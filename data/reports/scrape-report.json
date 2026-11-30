@@ -24,9 +24,9 @@
     "url": "https://www.aqa.org.uk/files/resources.biology.AQA-8461-RIS_PDF/f53e51c8f1c40b7f66a22384b265fd46ee84faf5.pdf",
     "text": "Insight report: results at a glance - June 2018 - Biology GCSE Biology • PDF • 1.08 MB • Published: 05 Jan 2019",
     "context": [
-     "Question paper (Modified A4 18pt) (Foundation) : Paper 2 - November 2021 - Biology",
      "Explore your results with Data Insights",
-     "10"
+     "10",
+     "GCSE Biology8461"
     ],
     "why": "could not work out doc type"
    },
@@ -35,6 +35,14 @@
     "text": "",
     "context": [
      "Question paper (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/41c34dc473b11ba6d0bd21ec5d885730c20fd4ce.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 2 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -69,26 +77,16 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/41c34dc473b11ba6d0bd21ec5d885730c20fd4ce.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bbfe6ac78c52a384e4e8aa57e24d651f950329d1.pdf",
     "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/2c75e27e9960556ada5402dc8588a939eb1db07c.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a0f269916a712a08c79119756ed8982bc012d9b1.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/52aa82e4d6da45fae8b182384d8e5f11dfccb898.pdf",
@@ -115,6 +113,14 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a0f269916a712a08c79119756ed8982bc012d9b1.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/b9a9417f5d544beba8dae16fc3c10582ee5769e0.pdf",
     "text": "",
     "context": [],
@@ -135,12 +141,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ee5dc019ad7306f397c539d30ceeaf1ca20f2298.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6fc7e4f44d60cbb149879a63cba29f6de6f9d21e.pdf",
     "text": "",
     "context": [],
@@ -153,26 +153,10 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bbfe6ac78c52a384e4e8aa57e24d651f950329d1.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ee5dc019ad7306f397c539d30ceeaf1ca20f2298.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ec49086966c204b53a24ba8c62d5ae14a64849ac.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/dae808f93bdee75ea3e4d17f4a3f17a5a44f2562.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/844c077ac6f14b3242d5eb1e8beab67b565adf1a.pdf",
@@ -207,14 +191,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/8d711ebd0128dce40f21490bfc3ab7305e492fda.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/f10840210e33cb201375de228fb6b10028bc2736.pdf",
     "text": "",
     "context": [],
@@ -225,6 +201,14 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8d711ebd0128dce40f21490bfc3ab7305e492fda.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 - June 2024"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/f7fd7d36179ffec140760465d10eaf368822c17f.pdf",
@@ -239,42 +223,26 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/dae808f93bdee75ea3e4d17f4a3f17a5a44f2562.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ec49086966c204b53a24ba8c62d5ae14a64849ac.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/46116ac691d43d67fbc6a7ed334827b66a097efe.pdf",
     "text": "",
     "context": [
      "Examiner report (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/19141a5503fb51b7d944d33c197942392b0d0fca.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Modified A4 18pt) (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/39ea8f7af3343b2a238fdbaed69db631d96edb34.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Modified A4 18pt) (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/cacfb68fa49512db209cf0fdbe5b5aff8c0f4dda.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Modified A3 36pt) (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/655e65dd73cee18d7f5392c2ce6fe9142da30f06.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Modified A3 36pt) (Higher): Paper 1 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -835,10 +803,42 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/19141a5503fb51b7d944d33c197942392b0d0fca.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Modified A4 18pt) (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/39ea8f7af3343b2a238fdbaed69db631d96edb34.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Modified A4 18pt) (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/cacfb68fa49512db209cf0fdbe5b5aff8c0f4dda.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Modified A3 36pt) (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/91d85b8e29e1f9edb82c9d9e72324057e39e0b4e.pdf",
     "text": "",
     "context": [
      "Question paper ( Modified A4 18pt) (Foundation): Paper 1 - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/655e65dd73cee18d7f5392c2ce6fe9142da30f06.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Modified A3 36pt) (Higher): Paper 1 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -977,9 +977,9 @@
     "url": "https://www.aqa.org.uk/files/resources.chemistry.AQA-8462-RIS-2019_PDF/10ad40708a2be9993cf7a3595e87b97707c5c297.pdf",
     "text": "Insight report: results at a glance - June 2019 - Chemistry GCSE Chemistry • PDF • 390.91 KB • Published: 17 Sep 2019",
     "context": [
-     "Mark scheme (Foundation): Paper 2 - June 2025 - Chemistry",
      "Explore your results with Data Insights",
-     "10"
+     "10",
+     "GCSE Chemistry8462"
     ],
     "why": "could not work out doc type"
    },
@@ -987,7 +987,7 @@
     "url": "https://www.aqa.org.uk/files/resources.chemistry.AQA-8462-RIS_PDF/472fc6b3bb9034b3781b52d1833ab301b876808d.pdf",
     "text": "Insight report: results at a glance - June 2018 - Chemistry GCSE Chemistry • PDF • 1.21 MB • Published: 05 Jan 2019",
     "context": [
-     "Question paper ( Modified A4 18pt) (Higher): Paper 2 - June 2024 - Chemistry",
+     "Question paper (Modified A3 36pt) (Higher): Paper 1 - June 2025 - Chemistry",
      "Explore your results with Data Insights",
      "10"
     ],
@@ -1062,14 +1062,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ee1dfa784f0721caeee2b5f2e317ed68491a4baa.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/eb7cb6b60d9dc2a5a58f7411da7a2d1dc5986518.pdf",
     "text": "",
     "context": [
@@ -1086,6 +1078,14 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ee1dfa784f0721caeee2b5f2e317ed68491a4baa.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/30eab43ad173a1857b2d9247fb338cfa21f5e8dd.pdf",
     "text": "",
     "context": [
@@ -1098,54 +1098,6 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/49daf21ce008bccd20f3a87faea5b4e7ae17cab0.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f5d24b948fc2266e8248bb130448bfebf172f606.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/3ae143743d9353839adec5528288dbbc15d2f7c3.pdf",
-    "text": "",
-    "context": [
-     "Insert (Modified A4 18pt) (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1c9f65ecae4f06c77abf685b881b36e646a4dccd.pdf",
-    "text": "",
-    "context": [
-     "Insert (Modified A3 36pt) (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ade9bf7d4310acba4c52c292977b830525ea881d.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Modified A4 18pt) (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ff767805cedd8464e023057632fd11f95fd0dd1d.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Modified A3 36pt) (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/768fb3f9fa7502162c256460d9e9e9c99fb7bcb1.pdf",
@@ -1582,6 +1534,14 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/49daf21ce008bccd20f3a87faea5b4e7ae17cab0.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/d029c9062af87a14c904acb19c58543cffc9190d.pdf",
     "text": "",
     "context": [],
@@ -1604,6 +1564,14 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f5d24b948fc2266e8248bb130448bfebf172f606.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/9a87314b9539e0ee468c350a09ae43fb0c640bb6.pdf",
@@ -1948,6 +1916,38 @@
     "text": "",
     "context": [
      "Question paper ( Modified A4 18pt) (Higher): Paper 2 - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/3ae143743d9353839adec5528288dbbc15d2f7c3.pdf",
+    "text": "",
+    "context": [
+     "Insert (Modified A4 18pt) (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1c9f65ecae4f06c77abf685b881b36e646a4dccd.pdf",
+    "text": "",
+    "context": [
+     "Insert (Modified A3 36pt) (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ade9bf7d4310acba4c52c292977b830525ea881d.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Modified A4 18pt) (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ff767805cedd8464e023057632fd11f95fd0dd1d.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Modified A3 36pt) (Higher): Paper 1 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -2442,6 +2442,20 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d61b58edb75fbdf468d30fb455b51be6f033b2e9.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4d8eecb028d7aae94db02b661700045a72ad9832.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 1 Explorations in creative reading and writing - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/38bc69939e242143e11361555a50fb6fbeb72229.pdf",
     "text": "",
     "context": [
@@ -2458,12 +2472,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d61b58edb75fbdf468d30fb455b51be6f033b2e9.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/e59fe981d54968960dd8be4badab686c7f38a6f8.pdf",
     "text": "",
     "context": [
@@ -2472,26 +2480,24 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/6b5bfb98110c819b5e7cc4f82511f554d2ba642f.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 2 Writers viewpoints and perspectives - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2e6b4c6fe9c3819a911aa944c62d8109ea8b61c3.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6aa34e45bd886bd57e9d84ab9eb0677dee56814f.pdf",
     "text": "",
     "context": [
      "Question paper: Paper 1 Explorations in creative reading and writing - November 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4d8eecb028d7aae94db02b661700045a72ad9832.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Paper 1 Explorations in creative reading and writing - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7590eea6fb0f53a8098a7d5ce126265a18db878d.pdf",
-    "text": "",
-    "context": [
-     "Insert: Paper 1 Explorations in creative reading and writing - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -2516,6 +2522,14 @@
     "text": "",
     "context": [
      "Insert: Paper 1 Explorations in creative reading and writing - November 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7590eea6fb0f53a8098a7d5ce126265a18db878d.pdf",
+    "text": "",
+    "context": [
+     "Insert: Paper 1 Explorations in creative reading and writing - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -2556,20 +2570,6 @@
      "Mark scheme: Paper 2 Writers viewpoints and perspectives - November 2024"
     ],
     "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/6b5bfb98110c819b5e7cc4f82511f554d2ba642f.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Paper 2 Writers viewpoints and perspectives - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/2e6b4c6fe9c3819a911aa944c62d8109ea8b61c3.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/78e0e54a6051a0048523e6e15a123dbb46e31905.pdf",
@@ -3757,9 +3757,9 @@
    "read 20 pages of results"
   ],
   "doc_types": {
+   "mark_scheme": 29,
    "question_paper": 28,
    "insert": 27,
-   "mark_scheme": 29,
    "examiner_report": 41
   },
   "series": [
@@ -3890,26 +3890,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/06a1f8526d000ba281779c1e5d15da64fbce958b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/923c7c652589d4719b9db4e10ed29069e1386763.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/74621a3da483ecc4f5c285dd4b92250a57acea3f.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 1 Shakespeare and the 19th-century novel - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/7c6b3190644e8fe887df95aac8709d6815996a9a.pdf",
     "text": "",
     "context": [],
@@ -3922,7 +3902,19 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/06a1f8526d000ba281779c1e5d15da64fbce958b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6b6ad6d5656c8f43735703b17c9ca2c17e76b436.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/923c7c652589d4719b9db4e10ed29069e1386763.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -4162,6 +4154,14 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/74621a3da483ecc4f5c285dd4b92250a57acea3f.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 1 Shakespeare and the 19th-century novel - June 2024"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/0494ffe7e7d0ef180daa8a970d66426292d38869.pdf",
@@ -5702,19 +5702,19 @@
   "board": "AQA",
   "url": "https://www.aqa.org.uk/subjects/history/gcse/history-8145/assessment-resources",
   "mode": "browser",
-  "links": 1690,
-  "kept": 454,
+  "links": 1684,
+  "kept": 460,
   "skipped": {
-   "not a paper (modified, specimen, data sheet, etc.)": 645
+   "not a paper (modified, specimen, data sheet, etc.)": 633
   },
   "unclassified": [
    {
     "url": "https://www.aqa.org.uk/files/resources.history.AQA-8145-RIS-2019_PDF/d0252fbc063455400df9e0caaef495d7ba4bbb7b.pdf",
     "text": "Insight report: results at a glance - June 2019 - History GCSE History • PDF • 504.8 KB • Published: 17 Sep 2019",
     "context": [
-     "Question paper: Paper 1 Section A Option A America, 1840-1895: Expansion and consolidation - November 2021 - History",
      "Explore your results with Data Insights",
-     "10"
+     "10",
+     "GCSE History8145"
     ],
     "why": "could not work out doc type"
    },
@@ -5725,6 +5725,126 @@
      "Mark scheme: Paper 2 Section B Option C Elizabethan England, c1568-1603 - June 2024 - History",
      "Explore your results with Data Insights",
      "10"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/948141b48e3bdda25517a72c9a98271ad86b71bf.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 2 Section A Option A Britain: Health and the people: c1000 to the present day - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/253d120362bd2371b30da14b4bce43bdecdf4de7.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 1 Section B Option A Conflict and tension: The First World War, 1894-1918 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/295bc40a1abb63b738d14451aba0166b89b552ae.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/68f1f3c274984c40a167973808403e0bb51822ff.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/839396ef1111faef19d508a773cc508e21918fde.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 1 Section B Option A Conflict and tension: The First World War, 1894-1918 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a128c8635d187b782cf531c2b37ff140d607311c.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 2 Section A Option A Britain: Health and the people: c1000 to the present day - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1a4e8e54ec9694b8a5ef2e4fd09afeb52eeb8824.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/86ba3a0056d4e4db13d278c9b65087906a9b752a.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/626fb4ddbe0574c26d747b7f308f19e15fde612a.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d86ff995af8fa8a47139153461bc9c13d166dd66.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a5d5dfa73bb3c38600d7f49f0ec6a32ebf68bff4.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 1 Section A Option C Russia, 1894-1945: Tsardom and communism - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b2f3a9da3b2c86e916a3bb5cd4783229fd270949.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 1 Section A Option C Russia, 1894-1945: Tsardom and communism - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2fbbfaa4e8ce63742170140cabd9bd3cf5fe1c37.pdf",
+    "text": "",
+    "context": [
+     "Insert: Paper 2 Section A Option C Britain: Migration, empires and the people: c790 to the present day - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0e07e2b096e715227fa872cd128856beba74b311.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 2 Section A Option C Britain: Migration, empires and the people: c790 to the present day - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2ecdab48db8a0069a317b232dbfc19333969f7b9.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 2 Section A Option C Britain: Migration, empires and the people: c790 to the present day - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b691a8f3aedb94dde5e1c034d2046f57355ffb4f.pdf",
+    "text": "",
+    "context": [
+     "Insert: Paper 1 Section A Option C Russia, 1894-1945: Tsardom and communism - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -5771,14 +5891,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/948141b48e3bdda25517a72c9a98271ad86b71bf.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 2 Section A Option A Britain: Health and the people: c1000 to the present day - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/684f54e63d8e3826bec898f69cc13bb8000bdcbf.pdf",
     "text": "",
     "context": [],
@@ -5792,12 +5904,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/f8b04d213fd30e4db164d7699acfc52691e9416b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/68f1f3c274984c40a167973808403e0bb51822ff.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -5821,25 +5927,19 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/051986e76f1de5ea831eac02684ad3903aa04919.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/1734ca84dfb8bb9b5de433c80bf7175f23b251c5.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/dd2fa01ae17559c26589e2f51a094b3452c98c33.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/051986e76f1de5ea831eac02684ad3903aa04919.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/6cb2e067450126f9ca02e2aec4235bec45b89cf4.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/dd2fa01ae17559c26589e2f51a094b3452c98c33.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -5852,6 +5952,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/b96c8e2c3e402fcd39e63da220774f76c942b0a5.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/6cb2e067450126f9ca02e2aec4235bec45b89cf4.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -5876,24 +5982,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/b1f280999973d70e3f630d5d3b608cc973d65030.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/3e567a6953344508d82de60215fbcfd58154f6ab.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d355adaeb2c95b1e88df89f8951530e38553b470.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f181e1dcd5e21cd49e2ab5af9ba587c9ef156336.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -5941,6 +6029,24 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/3e567a6953344508d82de60215fbcfd58154f6ab.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d355adaeb2c95b1e88df89f8951530e38553b470.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f181e1dcd5e21cd49e2ab5af9ba587c9ef156336.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6bb48f9e5d0ac1e5e4bf3696659349815ee4d188.pdf",
     "text": "",
     "context": [],
@@ -5983,6 +6089,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/6e815f9258679eecd07c0cfc76ffaf65e5d28723.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/a2064a8716bab9ff1ff9f0dbc7925bed3951ff6d.pdf",
     "text": "",
     "context": [],
@@ -5995,7 +6107,13 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/6e815f9258679eecd07c0cfc76ffaf65e5d28723.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9809e586471483304afb208e1219e31161cb234b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bf192b4810c6ce8262cd14fdedf652c652526c91.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -6017,26 +6135,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/253d120362bd2371b30da14b4bce43bdecdf4de7.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 1 Section B Option A Conflict and tension: The First World War, 1894-1918 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/1f9169eab120b6e3fce3e4aa1cc5248666c8b1a7.pdf",
     "text": "",
     "context": [
      "Insert: Paper 2 Section A Option A Britain: Health and the people: c1000 to the present day - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/295bc40a1abb63b738d14451aba0166b89b552ae.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -6047,18 +6149,6 @@
      "Insert: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025"
     ],
     "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9809e586471483304afb208e1219e31161cb234b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bf192b4810c6ce8262cd14fdedf652c652526c91.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/4f0498a5e00222fc9ed5f7b711db9488ca5d8f00.pdf",
@@ -6113,12 +6203,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/86ba3a0056d4e4db13d278c9b65087906a9b752a.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/0ecde0b9312e14fac000bd1dc2676fa4172439e7.pdf",
     "text": "",
     "context": [],
@@ -6138,12 +6222,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/938b4604eaf5811279bb132380e6e93c58c798c0.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/626fb4ddbe0574c26d747b7f308f19e15fde612a.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -6390,12 +6468,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/cacbe2c7039a7cd6da2a4b4314f25758d1ea0615.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d86ff995af8fa8a47139153461bc9c13d166dd66.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -8411,14 +8483,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a128c8635d187b782cf531c2b37ff140d607311c.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Paper 2 Section A Option A Britain: Health and the people: c1000 to the present day - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/640f70b5904abbcfd53ce0a59891c9083d9b131e.pdf",
     "text": "",
     "context": [],
@@ -9149,26 +9213,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1a4e8e54ec9694b8a5ef2e4fd09afeb52eeb8824.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/db2472a03a2d061e675affbb450fd1d5cf0754c9.pdf",
     "text": "",
     "context": [
      "Question paper (Modified A4 18pt): Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/839396ef1111faef19d508a773cc508e21918fde.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Paper 1 Section B Option A Conflict and tension: The First World War, 1894-1918 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9379,51 +9427,15 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d9d881686bd3c2e586d0109adedaddbb639191b1.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0159765afeb7ecd4b5bcdd055ec9a0ca4d63ee69.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/21e6c93116113e172d03e18891e0e302c7d1b75f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ac73889e1255a978ce2b94fabc8c88b5e93654fd.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4d0f941276cc24df5fb64183dfa4686b30a87895.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/517cc883bc5b186fd17dfc64731c47877bb74917.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
    }
   ],
   "notes": [
    "read 60 pages of results"
   ],
   "doc_types": {
-   "question_paper": 142,
-   "mark_scheme": 145,
-   "insert": 139,
+   "question_paper": 144,
+   "insert": 141,
+   "mark_scheme": 147,
    "examiner_report": 28
   },
   "series": [
@@ -9439,7 +9451,7 @@
    "June 2009"
   ],
   "levels": {
-   "GCSE": 454
+   "GCSE": 460
   }
  },
  {
@@ -9447,10 +9459,10 @@
   "board": "AQA",
   "url": "https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/assessment-resources",
   "mode": "browser",
-  "links": 1396,
-  "kept": 482,
+  "links": 1402,
+  "kept": 488,
   "skipped": {
-   "not a paper (modified, specimen, data sheet, etc.)": 415
+   "not a paper (modified, specimen, data sheet, etc.)": 409
   },
   "unclassified": [
    {
@@ -9477,9 +9489,9 @@
     "url": "https://www.aqa.org.uk/files/resources.mathematics.AQA-8300-RIS-2019_PDF/2782431d0279994275d621b95155bd8027d54acb.pdf",
     "text": "Insight report: results at a glance - June 2019 - Mathematics GCSE Mathematics • PDF • 434.3 KB • Published: 17 Sep 2019 Exam preparation Analysis",
     "context": [
+     "8300 GCSE Foundation Indices Practice Topic Test",
      "Explore your results with Data Insights",
-     "10",
-     "GCSE Mathematics8300"
+     "10"
     ],
     "why": "could not work out doc type"
    },
@@ -9504,16 +9516,32 @@
     "why": "could not work out series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/fc9ef8262b581fcc2228663a1afda68985a45db0.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1a0db540fc1f58053c5b625dc2c1d29d5ae58c32.pdf",
     "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
+    "context": [
+     "Question paper (Higher): Paper 2 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/e1b7736f029e91ae154d9a08fd85dfeed7d83e84.pdf",
     "text": "",
     "context": [
      "Question paper (Foundation): Paper 1 Non-calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/fc9ef8262b581fcc2228663a1afda68985a45db0.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/df541b2ac63c4254ed316deef9a7d1d4ce4b2cf4.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Foundation): Paper 1 Non-calculator - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9526,58 +9554,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/b4f9c894a1eee9782ad4decb22cc7bfa65d2bc93.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 1 Non-calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/3eb7bac74cd9a86d811c414b5b4e33ac1d0c063f.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 Non-calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/df541b2ac63c4254ed316deef9a7d1d4ce4b2cf4.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Foundation): Paper 1 Non-calculator - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4a44af4bc685700a36159012f953ac67bab06e0b.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 3 Calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/9d4d67c342aebe62218517e615040f7aac1a0043.pdf",
     "text": "",
     "context": [
      "Question paper (Higher): Paper 2 Calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/79cb27699e6659457656b6bae8f81f4b47c439e9.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 3 Calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0fc3fb7c4be1f9c9dcb7b54e43a398f59e19d1df.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 3 Calculator - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9590,10 +9570,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/daf9cb2457bc6ff4adbd36c2aa01b4e94edb40d4.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0fc3fb7c4be1f9c9dcb7b54e43a398f59e19d1df.pdf",
     "text": "",
     "context": [
-     "Question paper (Foundation): Paper 3 Calculator - June 2024"
+     "Question paper (Higher): Paper 3 Calculator - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9614,40 +9594,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f4774764559297cbd2872fc83aa46472bc4036db.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 3 Calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/3c9603133c9915f1611a5b176715a437b29fee93.pdf",
     "text": "",
     "context": [
      "Mark scheme (Higher): Paper 2 Calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1a0db540fc1f58053c5b625dc2c1d29d5ae58c32.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 2 Calculator - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f4dd152b1f65881795e1b4693702bdf3b2f37394.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f64807e75a3ba2871037bf7fbf97ccb4b7ebca4c.pdf",
-    "text": "",
-    "context": [
-     "Insert (Foundation): Paper 1 Non-calculator - November 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9680,6 +9630,202 @@
     "text": "",
     "context": [
      "Insert (Foundation): Paper 3 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b4f9c894a1eee9782ad4decb22cc7bfa65d2bc93.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 1 Non-calculator - November 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/3eb7bac74cd9a86d811c414b5b4e33ac1d0c063f.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 Non-calculator - November 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4ad44eb0baff4fb3eec8e7cbc773b5bb7616473f.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 3 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d7dc9d8d2bb279de8224eeaed748f0f21a479645.pdf",
+    "text": "",
+    "context": [
+     "Insert (Foundation): Paper 1 Non-calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/fb0b68b9631b554e8b515fdbac2bafa9c8ae9c66.pdf",
+    "text": "",
+    "context": [
+     "Insert (Foundation): Paper 2 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4a44af4bc685700a36159012f953ac67bab06e0b.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 3 Calculator - November 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8f1e24921e62320bd6f6eb8c2a3b6239abe6cec5.pdf",
+    "text": "",
+    "context": [
+     "Examiner report (Foundation): Paper 1 Non-calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/620de4412f23a5eb016780c7df7a76096b070bda.pdf",
+    "text": "",
+    "context": [
+     "Examiner report (Higher): Paper 1 Non-calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4cf405130a325b6a4a9fefdd11e2454e40c1e63f.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 1 Non-calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/faca9645484a4f493d596dd2989ef2c015ee5ac5.pdf",
+    "text": "",
+    "context": [
+     "Examiner report (Foundation): Paper 2 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8018e0d4620e53520adcbed54ad5362c015c6b8a.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 2 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/508d206b98d97db94ff37569b5b60171608c35d9.pdf",
+    "text": "",
+    "context": [
+     "Examiner report (Higher): Paper 2 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/e12337616428d05600f0fd81cfdcabef3b1c535b.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 3 Calculator - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/79cb27699e6659457656b6bae8f81f4b47c439e9.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 3 Calculator - November 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f3ada63fb344b6e4de9225d12f44b369741204e1.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/daf9cb2457bc6ff4adbd36c2aa01b4e94edb40d4.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 3 Calculator - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bbdfff1b711b560a43148dc71eba49f16e7301d6.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/af29b360a550583a3c700e8043dacdb9fb66a25f.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/e1ca12a7a3ea0252af3aae7ac26539d8168a617f.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/6c6667faddf19096569fdf920b8c4999d6b2d38e.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/104f92bcd8ef05ac7e20aa311a69dcb51d94f08e.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bb4c443105820ea5997f43bc8539b595e8bb707f.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f5c20fa28549df8545520436f9e5bbddb05c0020.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ab7c20829c47e4f3cacf374c34e8e99f1b3a459d.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f4774764559297cbd2872fc83aa46472bc4036db.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 3 Calculator - November 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f4dd152b1f65881795e1b4693702bdf3b2f37394.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f64807e75a3ba2871037bf7fbf97ccb4b7ebca4c.pdf",
+    "text": "",
+    "context": [
+     "Insert (Foundation): Paper 1 Non-calculator - November 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9720,14 +9866,6 @@
     "text": "",
     "context": [
      "Insert (Higher): Paper 2 Calculator - November 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4ad44eb0baff4fb3eec8e7cbc773b5bb7616473f.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 3 Calculator - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -9858,12 +9996,16 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/fb0b68b9631b554e8b515fdbac2bafa9c8ae9c66.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b2bd0f43fcf530ab2be647dd3ad93016de3e304c.pdf",
     "text": "",
-    "context": [
-     "Insert (Foundation): Paper 2 Calculator - June 2025"
-    ],
-    "why": "could not work out doc type"
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/30b1ba09703f20b13c482a23139eed7bad4e2b45.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/a88b40a474887dd8650648a5c295550faa6737d8.pdf",
@@ -9898,12 +10040,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d7dc9d8d2bb279de8224eeaed748f0f21a479645.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b898953e9618c67b3da125b53f048cbf9efa18a1.pdf",
     "text": "",
-    "context": [
-     "Insert (Foundation): Paper 1 Non-calculator - June 2025"
-    ],
-    "why": "could not work out doc type"
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/5fd880cb33b7f4c77f580e19630ef453e5b34568.pdf",
@@ -9920,24 +10060,6 @@
      "Question paper (Modified A4 18pt) (Foundation): Paper 1 Non-calculator - June 2025"
     ],
     "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/b2bd0f43fcf530ab2be647dd3ad93016de3e304c.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/30b1ba09703f20b13c482a23139eed7bad4e2b45.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/b898953e9618c67b3da125b53f048cbf9efa18a1.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/996f5bf66602c75af199a51b311a715e7be2ce45.pdf",
@@ -9972,6 +10094,18 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/fcdbf36e862a5bace99010065418381a4c2955d0.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/faf7cc92694c8344a395654ff22c45dc2717b32e.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/fe6dd65912217fdc8052a5d11b4e30146ba3dc81.pdf",
     "text": "",
     "context": [
@@ -10004,19 +10138,7 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/faf7cc92694c8344a395654ff22c45dc2717b32e.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/1569576d751e66c252884e12c7a038582f95b425.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/fcdbf36e862a5bace99010065418381a4c2955d0.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -10130,12 +10252,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f3ada63fb344b6e4de9225d12f44b369741204e1.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/d95baef269d7520e87614d7647e6fafe0563ae53.pdf",
     "text": "",
     "context": [],
@@ -10214,12 +10330,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f5c20fa28549df8545520436f9e5bbddb05c0020.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/5cfec963d5c3ba34e956e06ab2550eb4c6554257.pdf",
     "text": "",
     "context": [],
@@ -10233,12 +10343,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/8262d08e00cdc460ef82a22620f5772df0a440e3.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ab7c20829c47e4f3cacf374c34e8e99f1b3a459d.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -10860,12 +10964,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bbdfff1b711b560a43148dc71eba49f16e7301d6.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/320c7f604ae9668a016c958bf3f1eb6966d0d158.pdf",
     "text": "",
     "context": [],
@@ -10896,12 +10994,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/af29b360a550583a3c700e8043dacdb9fb66a25f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/bfac05e2fa8c031ed8a242875f5db8f66815ac0a.pdf",
     "text": "",
     "context": [],
@@ -10921,12 +11013,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/754c551ee329aa5a60955ecde285ef5f0e92fd23.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/e1ca12a7a3ea0252af3aae7ac26539d8168a617f.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -10966,12 +11052,6 @@
      "Insert (Higher): Paper 1 Non-calculator - June 2024"
     ],
     "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bb4c443105820ea5997f43bc8539b595e8bb707f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/a57c04bbe4d0976027ed903fc6a6fc8713030f47.pdf",
@@ -11067,18 +11147,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/abf63c1d646d49aed4f76487953de279a902aefd.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/6c6667faddf19096569fdf920b8c4999d6b2d38e.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/104f92bcd8ef05ac7e20aa311a69dcb51d94f08e.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -11654,14 +11722,6 @@
     "text": "",
     "context": [
      "Question paper ( Modified A4 24pt) (Higher): Paper 3 Calculator - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4cf405130a325b6a4a9fefdd11e2454e40c1e63f.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 1 Non-calculator - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -12782,8 +12842,8 @@
   "doc_types": {
    "question_paper": 164,
    "mark_scheme": 162,
-   "insert": 26,
-   "examiner_report": 130
+   "insert": 28,
+   "examiner_report": 134
   },
   "series": [
    "November 2025",
@@ -12804,7 +12864,7 @@
    "June 2017"
   ],
   "levels": {
-   "GCSE": 482
+   "GCSE": 488
   }
  },
  {
@@ -15127,7 +15187,7 @@
     "url": "https://www.aqa.org.uk/files/resources.geography.AQA-70373-NEA-ESI_PDF/0b72c7c348625df0667217cf1fbbbce952b657c1.pdf",
     "text": "NEA task: Environmental and social impacts: Component 3 NEA Geography fieldwork investigation - Geography A-level Geography • PDF • 6.19 MB • Published: 13 Mar 2020",
     "context": [
-     "Question paper: Paper 1 Physical geography - June 2022 - Geography",
+     "Mark scheme: Paper 2 Human geography - June 2023 - Geography",
      "Explore your results with Data Insights",
      "10"
     ],
@@ -15164,30 +15224,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1c9879856f5a21faf817fad9d1df0d911d3f8704.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d23bdde5199f4899c8da259cd356a40f76d9a568.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0cb74fc625dbbe07ab4bf444d3af36c491c03b5b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/2152271efdc7b6c6bb95938f1e64f9c8deefd8ec.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/171af16b1a1a80ad22b9c4354c209b8de93f8b13.pdf",
     "text": "",
     "context": [],
@@ -15195,6 +15231,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/d797dfe2d465de401e20f4caed8c88698e576ab2.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1c9879856f5a21faf817fad9d1df0d911d3f8704.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -15224,6 +15266,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d23bdde5199f4899c8da259cd356a40f76d9a568.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/2ea8cae0150257bcbfbc3166306419a6a35d3024.pdf",
     "text": "",
     "context": [],
@@ -15231,6 +15279,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/8a551380e7fa9109a7823fe53894f438e5b678c0.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0cb74fc625dbbe07ab4bf444d3af36c491c03b5b.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -15249,6 +15303,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/a93152ed829b43d7b2af2e131f56785733d06238.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2152271efdc7b6c6bb95938f1e64f9c8deefd8ec.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -15930,6 +15990,18 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/75430ecbc872319ede7217a1734087317c3fcc35.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/72ca285cb7b4d324a4d35f33ba0b1983e09f9adc.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/1f24af0d720a3355c9b699e95b44c61b5601dac4.pdf",
     "text": "",
     "context": [],
@@ -15949,112 +16021,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/9eb7043d79e75efa292994bf56731f8e58c87bb9.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7c1466abbd522edba834be869b7afaa557998391.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1b621e2dc14fb6fa5bbdc032be5b995c9b110fd1.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/e4b7f534758e5464e7a04b171c50fdb420436724.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/6870d175a7f5b9d19b5af57295bebae7dde3177f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/679ad0f49c6578f85d4de60c16fbca858c778a0b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/42926340d09df68539b8eb17c343191906e08054.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/87c0573e9c07b2e68348875034fd74d8b31e4b4a.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/943aac39127095dfd3b00d4e04216ee3b93fc408.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/00f11c6b1215711e05f96a67ee3ca967ba9ef6a3.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/5c644501c88cc62312469d026c248c6ee297d7c9.pdf",
-    "text": "",
-    "context": [
-     "Question paper ( Modified A4 18pt): Component 1C The Tudors: England, 1485-1603 - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/986fe385454bdd03897fa7fd0b17d2f3cbe0d3ae.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Component 1C The Tudors: England, 1485-1603 - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0abee7a36458fde827f9db4a033f47e5ad4e29e9.pdf",
-    "text": "",
-    "context": [
-     "Examiners report: Component 1C The Tudors: England, 1485-1603 - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a4026417d2891774ce4d909c76c9b9f672f614ff.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Component 1C The Tudors: England, 1485-1603 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4c39d1d8f76859f6c372e6c719a3c18eccb592ae.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Component 1C The Tudors: England, 1485-1603 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/75430ecbc872319ede7217a1734087317c3fcc35.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/72ca285cb7b4d324a4d35f33ba0b1983e09f9adc.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -16109,6 +16075,18 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/0af076c5e9c02ae6283f031b8179649a593e310b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7c1466abbd522edba834be869b7afaa557998391.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1b621e2dc14fb6fa5bbdc032be5b995c9b110fd1.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -16324,6 +16302,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/e4b7f534758e5464e7a04b171c50fdb420436724.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/04281d5e192bf3a7af8fc1ab0698bda9a534d420.pdf",
     "text": "",
     "context": [],
@@ -16331,6 +16315,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/4eab1c008a731b2b13b91753cd36f6478b691f38.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/6870d175a7f5b9d19b5af57295bebae7dde3177f.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -16360,6 +16350,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/679ad0f49c6578f85d4de60c16fbca858c778a0b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/feb582155243258405f49cc8f170b5b4b2de00ee.pdf",
     "text": "",
     "context": [],
@@ -16372,6 +16368,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/42926340d09df68539b8eb17c343191906e08054.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/d9485f1095db8e5fa018e4c1029c72db824695df.pdf",
     "text": "",
     "context": [],
@@ -16379,6 +16381,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/357894b807ee3c95917eb84169303085e07fc11d.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/87c0573e9c07b2e68348875034fd74d8b31e4b4a.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -16721,6 +16729,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/4d90c344ed3721e3a1f6776b40f384cca32d4ac7.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/943aac39127095dfd3b00d4e04216ee3b93fc408.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -17155,6 +17169,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/ca1cac665ae4486e2599a58b79b3c4d62497f51a.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/00f11c6b1215711e05f96a67ee3ca967ba9ef6a3.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -18130,6 +18150,14 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/5c644501c88cc62312469d026c248c6ee297d7c9.pdf",
+    "text": "",
+    "context": [
+     "Question paper ( Modified A4 18pt): Component 1C The Tudors: England, 1485-1603 - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6d0f0c6c68b111120e6d38079109aab119e3431d.pdf",
     "text": "",
     "context": [
@@ -18878,10 +18906,26 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/986fe385454bdd03897fa7fd0b17d2f3cbe0d3ae.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Component 1C The Tudors: England, 1485-1603 - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/e2e49968dc1fd1a6e24d4eb7d5ecce65a28f3eb5.pdf",
     "text": "",
     "context": [
      "Question paper ( Modified A3 36pt): Component 1C The Tudors: England, 1485-1603 - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0abee7a36458fde827f9db4a033f47e5ad4e29e9.pdf",
+    "text": "",
+    "context": [
+     "Examiners report: Component 1C The Tudors: England, 1485-1603 - June 2024"
     ],
     "why": "could not work out doc type"
    },
@@ -19026,6 +19070,22 @@
     "text": "",
     "context": [
      "Examiners report: Component 2S The Making of Modern Britain, 1951-2007 - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4c39d1d8f76859f6c372e6c719a3c18eccb592ae.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Component 1C The Tudors: England, 1485-1603 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a4026417d2891774ce4d909c76c9b9f672f614ff.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Component 1C The Tudors: England, 1485-1603 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -23279,30 +23339,18 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ebe97e2f4b6b85f8a610ff569ada774ff8d9d8de.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 1 Education with theory and methods - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/c23bd63a143eb47b2986371ccea389688ef375ca.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a2d7c8d62cd518f017c80012bcb2317def610ae2.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ebe97e2f4b6b85f8a610ff569ada774ff8d9d8de.pdf",
     "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ea161256f3d3ca18e41d54a89009152272e5adbc.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
+    "context": [
+     "Question paper: Paper 1 Education with theory and methods - June 2025"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/7f29ede4c4beef631f922178059ccde054e866bc.pdf",
@@ -23363,7 +23411,19 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a2d7c8d62cd518f017c80012bcb2317def610ae2.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/b387c3b545f0fe49e14e3c3c05558fac5e4012f6.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ea161256f3d3ca18e41d54a89009152272e5adbc.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -23375,13 +23435,13 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/312f8c9d692f9635bb7d51d0c5aedebe5fa2332a.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4e37979073f2d3b9278e309cccb16253d76a68c5.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4e37979073f2d3b9278e309cccb16253d76a68c5.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/312f8c9d692f9635bb7d51d0c5aedebe5fa2332a.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -29793,21 +29853,29 @@
   "board": "AQA",
   "url": "https://www.aqa.org.uk/subjects/english/a-level/english-7702/assessment-resources",
   "mode": "browser",
-  "links": 268,
+  "links": 267,
   "kept": 76,
   "skipped": {
-   "not a paper (modified, specimen, data sheet, etc.)": 90
+   "not a paper (modified, specimen, data sheet, etc.)": 89
   },
   "unclassified": [
    {
     "url": "https://www.aqa.org.uk/files/efa9c851-3690-44a4-a978-3b0a40c9449a/bab88556cce35e997b3eb390b1eff7db0e25083b.pdf",
     "text": "2027 candidate record form - A-level English Language NEA – Language in action (7702/C) - English A-level English Language • PDF • 133.92 KB • Published: 01 Oct 2026",
     "context": [
-     "Question paper ( Modified A3 36pt): Paper 2 Language diversity and change - June 2024 - English",
      "Explore your results with Data Insights",
-     "10"
+     "10",
+     "A-level English Language7702"
     ],
     "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bab88556cce35e997b3eb390b1eff7db0e25083b.pdf",
+    "text": "",
+    "context": [
+     "2027 candidate record form - A-level English Language NEA – Language in action (7702/C)"
+    ],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/2b8b76b08b0379752754a7dd0a590e3c58d5aa1c.pdf",
@@ -30468,14 +30536,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bab88556cce35e997b3eb390b1eff7db0e25083b.pdf",
-    "text": "",
-    "context": [
-     "2027 candidate record form - A-level English Language NEA – Language in action (7702/C)"
-    ],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/b13bf28632a8bf8f1505e57790277c82b8bd6b0d.pdf",
     "text": "",
     "context": [
@@ -31134,14 +31194,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ae4696ea323c96558f960f4a8207815508ee0120.pdf",
-    "text": "",
-    "context": [
-     "Insert (Modified A4 18pt): Paper 2A Texts in shared contexts: WW1 and its aftermath - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/34a49032ab2e1c5bb8a2a7296ca8869e5024a7de.pdf",
     "text": "",
     "context": [],
@@ -31398,6 +31450,14 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ae4696ea323c96558f960f4a8207815508ee0120.pdf",
+    "text": "",
+    "context": [
+     "Insert (Modified A4 18pt): Paper 2A Texts in shared contexts: WW1 and its aftermath - June 2025"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/83e489c60fc9862e9bb75a4b5f319adc61aa07ed.pdf",
@@ -51229,22 +51289,6 @@
   },
   "unclassified": [
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/966ee391fba60d910ec4a37473800e9e6e95ca13.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme: Paper 2 Human geography and geography fieldwork investigation - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7a16d7ac8bea6509e35ecc7702e6d4e8f1f00932.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 2 Human geography and geography fieldwork investigation - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6e2a25ac1ef71816b11353fd2132e2e6b97b1a21.pdf",
     "text": "",
     "context": [],
@@ -51417,6 +51461,22 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/966ee391fba60d910ec4a37473800e9e6e95ca13.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme: Paper 2 Human geography and geography fieldwork investigation - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7a16d7ac8bea6509e35ecc7702e6d4e8f1f00932.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 2 Human geography and geography fieldwork investigation - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/436e61cac5e15d26e63e4406394ebb018295b8d2.pdf",
     "text": "",
     "context": [],
@@ -51584,8 +51644,8 @@
    "read 6 pages of results"
   ],
   "doc_types": {
-   "mark_scheme": 16,
    "question_paper": 16,
+   "mark_scheme": 16,
    "examiner_report": 11
   },
   "series": [
@@ -51673,6 +51733,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7c5abcd9700a8a14f38c71a92dbfe4c1d075c929.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/b8f8c1b2b5a65785149bcc4f31e92b2a178b86d2.pdf",
     "text": "",
     "context": [],
@@ -51686,18 +51752,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/7b288b47bf99788b04931f2babfbf3d1ec46d3f4.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/df5698e7b810c07fe73610d9707885f5bc583284.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7c5abcd9700a8a14f38c71a92dbfe4c1d075c929.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -51721,6 +51775,24 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/82c1e789b948ed25b23a711dc4a56e897616fceb.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/df5698e7b810c07fe73610d9707885f5bc583284.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7a545f75b27ce942f9441a073db3b75478d6b360.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/c7c92759313ddc61788b53ac3f659a2c4ae4e16c.pdf",
     "text": "",
     "context": [],
@@ -51734,18 +51806,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/468e4ebdf8e515fb90d99fb096da31a0301e7019.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7a545f75b27ce942f9441a073db3b75478d6b360.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/82c1e789b948ed25b23a711dc4a56e897616fceb.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -57869,14 +57929,14 @@
   },
   "unclassified": [
    {
-    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
-    "text": "Standardisation: example work index - Art and Design PDF • 168.48 KB • Published: 10 Dec 2025",
+    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
+    "text": "Standardisation: example work index - Art and Design PDF • 157.9 KB • Published: 30 Nov 2026",
     "context": [
      "Explore your results with Data Insights",
      "10",
      "GCSE Art and Design (Art, craft and design)8201"
     ],
-    "why": "could not work out doc type and series"
+    "why": "could not work out doc type"
    },
    {
     "url": "https://www.aqa.org.uk/filestore/resources/art-and-design/AQA-GCSE-ART-STANDARDISATION.PDF",
@@ -57885,7 +57945,7 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -58020,14 +58080,14 @@
   },
   "unclassified": [
    {
-    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
-    "text": "Standardisation: example work index - Art and Design PDF • 168.48 KB • Published: 10 Dec 2025",
+    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
+    "text": "Standardisation: example work index - Art and Design PDF • 157.9 KB • Published: 30 Nov 2026",
     "context": [
      "Explore your results with Data Insights",
      "10",
      "GCSE Art and Design (Fine art)8202"
     ],
-    "why": "could not work out doc type and series"
+    "why": "could not work out doc type"
    },
    {
     "url": "https://www.aqa.org.uk/filestore/resources/art-and-design/AQA-GCSE-ART-STANDARDISATION.PDF",
@@ -58036,7 +58096,7 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -58171,14 +58231,14 @@
   },
   "unclassified": [
    {
-    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
-    "text": "Standardisation: example work index - Art and Design PDF • 168.48 KB • Published: 10 Dec 2025",
+    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
+    "text": "Standardisation: example work index - Art and Design PDF • 157.9 KB • Published: 30 Nov 2026",
     "context": [
      "Explore your results with Data Insights",
      "10",
      "GCSE Art and Design (Graphic communication)8203"
     ],
-    "why": "could not work out doc type and series"
+    "why": "could not work out doc type"
    },
    {
     "url": "https://www.aqa.org.uk/filestore/resources/art-and-design/AQA-GCSE-ART-STANDARDISATION.PDF",
@@ -58187,7 +58247,7 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -58322,14 +58382,14 @@
   },
   "unclassified": [
    {
-    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
-    "text": "Standardisation: example work index - Art and Design PDF • 168.48 KB • Published: 10 Dec 2025",
+    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
+    "text": "Standardisation: example work index - Art and Design PDF • 157.9 KB • Published: 30 Nov 2026",
     "context": [
      "Explore your results with Data Insights",
      "10",
      "GCSE Art and Design (Photography)8206"
     ],
-    "why": "could not work out doc type and series"
+    "why": "could not work out doc type"
    },
    {
     "url": "https://www.aqa.org.uk/filestore/resources/art-and-design/AQA-GCSE-ART-STANDARDISATION.PDF",
@@ -58338,7 +58398,7 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -58473,14 +58533,14 @@
   },
   "unclassified": [
    {
-    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
-    "text": "Standardisation: example work index - Art and Design PDF • 168.48 KB • Published: 10 Dec 2025",
+    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
+    "text": "Standardisation: example work index - Art and Design PDF • 157.9 KB • Published: 30 Nov 2026",
     "context": [
      "Explore your results with Data Insights",
      "10",
      "GCSE Art and Design (Textile design)8204"
     ],
-    "why": "could not work out doc type and series"
+    "why": "could not work out doc type"
    },
    {
     "url": "https://www.aqa.org.uk/filestore/resources/art-and-design/AQA-GCSE-ART-STANDARDISATION.PDF",
@@ -58489,7 +58549,7 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -58624,14 +58684,14 @@
   },
   "unclassified": [
    {
-    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
-    "text": "Standardisation: example work index - Art and Design PDF • 168.48 KB • Published: 10 Dec 2025",
+    "url": "https://www.aqa.org.uk/files/resources.art-and-design.AQA-GCSE-ART-STANDARDISATION_PDF/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
+    "text": "Standardisation: example work index - Art and Design PDF • 157.9 KB • Published: 30 Nov 2026",
     "context": [
      "Explore your results with Data Insights",
      "10",
      "GCSE Art and Design (Three-dimensional design)8205"
     ],
-    "why": "could not work out doc type and series"
+    "why": "could not work out doc type"
    },
    {
     "url": "https://www.aqa.org.uk/filestore/resources/art-and-design/AQA-GCSE-ART-STANDARDISATION.PDF",
@@ -58640,7 +58700,7 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ed001a27cdda1d08f3ae4bcd33c4dba8e58f750b.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/086510fdbd4c688950fe82a7f50c465880a790ab.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -60364,12 +60424,52 @@
   "board": "AQA",
   "url": "https://www.aqa.org.uk/subjects/chinese-mandarin/gcse/chinese-mandarin-8673/assessment-resources",
   "mode": "browser",
-  "links": 540,
+  "links": 539,
   "kept": 179,
   "skipped": {
-   "not a paper (modified, specimen, data sheet, etc.)": 126
+   "not a paper (modified, specimen, data sheet, etc.)": 125
   },
   "unclassified": [
+   {
+    "url": "https://www.aqa.org.uk/files/2f4ee25e-2803-4027-bd7c-e361a9ff60e0/26b8962d8cc01a8577b958b070e5ddd7f7f86774.pdf",
+    "text": "Teacher notes (Foundation): Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 865.55 KB • Published: 09 Sep 2025",
+    "context": [
+     "Sound file: tracked: Paper 1 Listening - June 2023 - Chinese (Mandarin)",
+     "Explore your results with Data Insights",
+     "10"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://www.aqa.org.uk/files/750da752-2606-414f-8e35-37eecd7f518a/ccbe5dd5bc8dc739b9277fd07d12b6db4807a1aa.pdf",
+    "text": "Candidate material (Higher): Photo card: Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 3.73 MB • Published: 09 Sep 2025",
+    "context": [
+     "Teacher notes (Foundation): Paper 2 Speaking - June 2023 - Chinese (Mandarin)",
+     "Explore your results with Data Insights",
+     "10"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://www.aqa.org.uk/files/c45940a9-d658-48c8-8408-3b02803f7d93/5fdd0d6e5c06a323fcd58db58b6e1958d1990b62.pdf",
+    "text": "Candidate material (Higher): Role play: Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 382.15 KB • Published: 09 Sep 2025",
+    "context": [
+     "Explore your results with Data Insights",
+     "10",
+     "GCSE Chinese (Mandarin)8673"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://www.aqa.org.uk/files/210eac72-ee0e-4d31-adec-614d155a8cd4/37518d72b0f66b636363002b9eeb866f62edf038.pdf",
+    "text": "Teacher notes (Higher): Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 860.87 KB • Published: 09 Sep 2025",
+    "context": [
+     "Candidate material (Modified A3 36pt) (Higher): Role play: Paper 2 Speaking - June 2023 - Chinese (Mandarin)",
+     "Explore your results with Data Insights",
+     "10"
+    ],
+    "why": "could not work out doc type"
+   },
    {
     "url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-8673SF-CM-JUN24_PDF/08d50a9d7ec05aa2ed5ddfdd8715ae310cd648ba.pdf",
     "text": "Candidate material (Foundation): Paper 2 Speaking - June 2024 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 2.88 MB • Published: 11 Jul 2025",
@@ -60391,46 +60491,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://www.aqa.org.uk/files/2f4ee25e-2803-4027-bd7c-e361a9ff60e0/26b8962d8cc01a8577b958b070e5ddd7f7f86774.pdf",
-    "text": "Teacher notes (Foundation): Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 865.55 KB • Published: 09 Sep 2025",
-    "context": [
-     "Candidate material (Higher): Paper 2 Speaking - June 2024 - Chinese (Mandarin)",
-     "Explore your results with Data Insights",
-     "10"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://www.aqa.org.uk/files/750da752-2606-414f-8e35-37eecd7f518a/ccbe5dd5bc8dc739b9277fd07d12b6db4807a1aa.pdf",
-    "text": "Candidate material (Higher): Photo card: Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 3.73 MB • Published: 09 Sep 2025",
-    "context": [
-     "Explore your results with Data Insights",
-     "10",
-     "GCSE Chinese (Mandarin)8673"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://www.aqa.org.uk/files/c45940a9-d658-48c8-8408-3b02803f7d93/5fdd0d6e5c06a323fcd58db58b6e1958d1990b62.pdf",
-    "text": "Candidate material (Higher): Role play: Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 382.15 KB • Published: 09 Sep 2025",
-    "context": [
-     "Candidate material (Modified A3 36pt) (Higher): Photo card: Paper 2 Speaking - June 2023 - Chinese (Mandarin)",
-     "Explore your results with Data Insights",
-     "10"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://www.aqa.org.uk/files/210eac72-ee0e-4d31-adec-614d155a8cd4/37518d72b0f66b636363002b9eeb866f62edf038.pdf",
-    "text": "Teacher notes (Higher): Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 860.87 KB • Published: 09 Sep 2025",
-    "context": [
-     "Candidate material (Modified A3 36pt) (Higher): Role play: Paper 2 Speaking - June 2023 - Chinese (Mandarin)",
-     "Explore your results with Data Insights",
-     "10"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://www.aqa.org.uk/files/78314b4e-1893-44d8-91a9-074299781673/414ef8ac4320afa15feb87500b6aab2f4b33497c.pdf",
     "text": "Teacher notes (Foundation): Paper 2 Speaking - June 2022 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 1.54 MB • Published: 09 Sep 2025",
     "context": [
@@ -60444,9 +60504,9 @@
     "url": "https://www.aqa.org.uk/files/87f77f17-bc5c-47cc-b704-24f496608bcf/624c1093e1c312de5e554853b047dd7644299674.pdf",
     "text": "Candidate material (Higher): Photo card: Paper 2 Speaking - June 2022 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 1.39 MB • Published: 09 Sep 2025",
     "context": [
+     "Teacher notes (Foundation): Paper 2 Speaking - June 2022 - Chinese (Mandarin)",
      "Explore your results with Data Insights",
-     "10",
-     "GCSE Chinese (Mandarin)8673"
+     "10"
     ],
     "why": "could not work out doc type"
    },
@@ -60474,9 +60534,9 @@
     "url": "https://www.aqa.org.uk/files/301f7a93-e2b7-43de-8e3f-810047fca84f/a06e35e8ba64f3b369008487048e223f3e9be471.pdf",
     "text": "Candidate material (Foundation): Photo card: Paper 2 Speaking - June 2023 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 3.74 MB • Published: 09 Sep 2025",
     "context": [
-     "Teacher notes (Higher): Paper 2 Speaking - June 2022 - Chinese (Mandarin)",
      "Explore your results with Data Insights",
-     "10"
+     "10",
+     "GCSE Chinese (Mandarin)8673"
     ],
     "why": "could not work out doc type"
    },
@@ -60491,12 +60551,22 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://www.aqa.org.uk/files/ea07fe6d-5696-4e6a-9db6-a05837c66f3a/8866f8b4eb479a9d9c9b8f48fd7507125d03c4a8.pdf",
+    "text": "Candidate material (Foundation): Photo card: Paper 2 Speaking - June 2022 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 1.39 MB • Published: 09 Sep 2025",
+    "context": [
+     "Mark scheme (Foundation): Paper 1 Listening - June 2024 - Chinese (Mandarin)",
+     "Explore your results with Data Insights",
+     "10"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-8673SF-AM-JUN24_PDF/a4a41783c5e8576cecdc8f6c01603246688ad385.pdf",
     "text": "Assessment material (Foundation): Paper 2 Speaking - June 2024 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 187.73 KB • Published: 11 Jul 2025",
     "context": [
+     "Question paper (Modified A4 18pt) (Higher) : Paper 4 Writing - June 2023 - Chinese (Mandarin)",
      "Explore your results with Data Insights",
-     "10",
-     "GCSE Chinese (Mandarin)8673"
+     "10"
     ],
     "why": "could not work out doc type"
    },
@@ -60534,19 +60604,9 @@
     "url": "https://www.aqa.org.uk/files/62eb552b-ca32-4744-8305-5570cafca6fd/6fe6cd1ba4cdea6341d5b159be634afca96ab319.pdf",
     "text": "Candidate material (Foundation): Role play: Paper 2 Speaking - June 2022 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 388.2 KB • Published: 09 Sep 2025",
     "context": [
-     "Candidate material (Modified A3 36pt) (Foundation): Photo card: Paper 2 Speaking - June 2022 - Chinese (Mandarin)",
      "Explore your results with Data Insights",
-     "10"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://www.aqa.org.uk/files/ea07fe6d-5696-4e6a-9db6-a05837c66f3a/8866f8b4eb479a9d9c9b8f48fd7507125d03c4a8.pdf",
-    "text": "Candidate material (Foundation): Photo card: Paper 2 Speaking - June 2022 - Chinese (Mandarin) GCSE Chinese (Mandarin) • PDF • 1.39 MB • Published: 09 Sep 2025",
-    "context": [
-     "Mark scheme (Foundation): Paper 1 Listening - June 2024 - Chinese (Mandarin)",
-     "Explore your results with Data Insights",
-     "10"
+     "10",
+     "GCSE Chinese (Mandarin)8673"
     ],
     "why": "could not work out doc type"
    },
@@ -60731,6 +60791,78 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d094a2296eef93000448d3113a79baa37a6ca46f.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/df66abf4dc12db5908d597e3e0010481af644354.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/3b354044991acdb41810cdb2408344cc5fd1c499.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1ecf8631fa0b6c37e6b896431a5a647a97dfb27d.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1e6b9c56688ac13899aa43e648fadd4cc4f3c7cc.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/84fc5541bbfe206241896de34bab454360ffe5f4.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/5b40fae824498f7d2ef7676452c09bdae8fe423e.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/df909a317943919f327b289918ea0b4ac9955dc4.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8fc26a92c5d4b06ca1a9a1379952c287f6b77e85.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/07654edfecccc7a38adfe4bf7bbed347aea86ebf.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/817be41690c18d5a5b282193701f73d8fab6f4e5.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d7f1f5e3c703706c9e08f85c9ea6760464b98341.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/be7d2722bb126e45249af0f4530fa354fa77e13c.pdf",
     "text": "",
     "context": [
@@ -60867,12 +60999,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d094a2296eef93000448d3113a79baa37a6ca46f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/69d9a18be6c7410b618db7b6b7b6e9889d6c1d61.pdf",
     "text": "",
     "context": [
@@ -61001,7 +61127,31 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/df66abf4dc12db5908d597e3e0010481af644354.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/e7fb387c153516f6eca274cc16c031e7026bfd36.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/727cdb2ec3125ee2dad95e1d4e306b13f89dc18b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/11fbea5cb7e51605ae642750748f2afa6608d880.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0ce5cdc8b251810761dba54d6158a13f2ae68ece.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/522fdd30b2e64a4b3bf0e1cf5310b94bf446a925.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -61087,10 +61237,98 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/3b354044991acdb41810cdb2408344cc5fd1c499.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f1b17e317bcfbdcb5dd0238c22b9541d72766e5e.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c0a111b4f22827f2ffe2a0f452736d3555953fc0.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/881a7323545268ae7b639eac78e3b9840ef42d64.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/94ec3493e55fc661554b9045517a08cb16617219.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8aa02c0227b1aee028ef356d44a7db122d80acf3.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/26b8962d8cc01a8577b958b070e5ddd7f7f86774.pdf",
+    "text": "",
+    "context": [
+     "Teacher notes (Foundation): Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ccbe5dd5bc8dc739b9277fd07d12b6db4807a1aa.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Higher): Photo card: Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7699fe666faa4e3aade2cb7c6200a994d86b7ff8.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Modified A4 18pt) (Higher): Photo card: Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0939e4adbff5918dc031a158171e493c2281db7b.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Modified A3 36pt) (Higher): Photo card: Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/5fdd0d6e5c06a323fcd58db58b6e1958d1990b62.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Higher): Role play: Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2441f84253ab076c900f8bc760bb1c4c85bcdb81.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Modified A4 18pt) (Higher): Role play: Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/73abe3ce548f3bd169c5fe3842a8c5b5378a3303.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Modified A3 36pt) (Higher): Role play: Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/37518d72b0f66b636363002b9eeb866f62edf038.pdf",
+    "text": "",
+    "context": [
+     "Teacher notes (Higher): Paper 2 Speaking - June 2023"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/dcbeea553857ae1def536bdb2feb0909ef805116.pdf",
@@ -61213,142 +61451,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/26b8962d8cc01a8577b958b070e5ddd7f7f86774.pdf",
-    "text": "",
-    "context": [
-     "Teacher notes (Foundation): Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ccbe5dd5bc8dc739b9277fd07d12b6db4807a1aa.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Higher): Photo card: Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7699fe666faa4e3aade2cb7c6200a994d86b7ff8.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Modified A4 18pt) (Higher): Photo card: Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0939e4adbff5918dc031a158171e493c2281db7b.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Modified A3 36pt) (Higher): Photo card: Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/5fdd0d6e5c06a323fcd58db58b6e1958d1990b62.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Higher): Role play: Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/2441f84253ab076c900f8bc760bb1c4c85bcdb81.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Modified A4 18pt) (Higher): Role play: Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/73abe3ce548f3bd169c5fe3842a8c5b5378a3303.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Modified A3 36pt) (Higher): Role play: Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/37518d72b0f66b636363002b9eeb866f62edf038.pdf",
-    "text": "",
-    "context": [
-     "Teacher notes (Higher): Paper 2 Speaking - June 2023"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1ecf8631fa0b6c37e6b896431a5a647a97dfb27d.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1a81c2bd4870bbcfa5d0ccd3fd627d1d021f1160.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1e6b9c56688ac13899aa43e648fadd4cc4f3c7cc.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/84fc5541bbfe206241896de34bab454360ffe5f4.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1e346174dd039f1fc462922614ae6c83901d3e5e.pdf",
-    "text": "",
-    "context": [
-     "Question paper ( Modified A4 24pt) (Foundation): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4e1ed8243d5e9e1403387da477e3da6bc362f1ce.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f7ec74ca40d19db1a19555b341a2fa8b51e70058.pdf",
-    "text": "",
-    "context": [
-     "Transcript (Foundation): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/8bc9b6413b2c505be03e71ef706b2b2fe0a3bd18.pdf",
-    "text": "",
-    "context": [
-     "Examiner report (Foundation): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c994da657000c6f34bbfd27131af822bd9799674.pdf",
-    "text": "",
-    "context": [
-     "Question paper ( Modified A4 18pt) (Higher): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a0e4d3300cd6ff2b89edd8fe7ce22f873a3dc340.pdf",
-    "text": "",
-    "context": [
-     "Question paper ( Modified A3 36pt) (Higher): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/360ae3dc1c87418e5c6c5b4226b0254f1fd68d26.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/5b884afa99e75d565bb602319730793c123b602a.pdf",
@@ -61447,7 +61553,221 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/5b40fae824498f7d2ef7676452c09bdae8fe423e.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1e346174dd039f1fc462922614ae6c83901d3e5e.pdf",
+    "text": "",
+    "context": [
+     "Question paper ( Modified A4 24pt) (Foundation): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4e1ed8243d5e9e1403387da477e3da6bc362f1ce.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f7ec74ca40d19db1a19555b341a2fa8b51e70058.pdf",
+    "text": "",
+    "context": [
+     "Transcript (Foundation): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8bc9b6413b2c505be03e71ef706b2b2fe0a3bd18.pdf",
+    "text": "",
+    "context": [
+     "Examiner report (Foundation): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c994da657000c6f34bbfd27131af822bd9799674.pdf",
+    "text": "",
+    "context": [
+     "Question paper ( Modified A4 18pt) (Higher): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a0e4d3300cd6ff2b89edd8fe7ce22f873a3dc340.pdf",
+    "text": "",
+    "context": [
+     "Question paper ( Modified A3 36pt) (Higher): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/360ae3dc1c87418e5c6c5b4226b0254f1fd68d26.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9030f6ca8caea6172fad50920094ace26f6f8f9e.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/118cfe6d039d1c4d597fbfed44acfb09cd4bb259.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 3 Reading - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9984877058ba4d126667a2753ec1d1a26a26d384.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4bab0babd9ab93becf57b0e7d6f11a0cac5dace9.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c3be91b3fe01383db26ca6493d97474bd7a58a54.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/42ad43afa6ee0bf23543771a7476aae341ac2f69.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a891de3b098d6770378772b4f03217d73964414b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/27a1ef0af08c7a267980da757d0b3c0c3fe3a28e.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8c2bdde498fdd7df257a13bc018eb49336af03b7.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a3c329f03de3ce4e4017c160ca1c67194eb0a434.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b38c13b0249cd32d9b490f15b6ded9d4a23a6a87.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/386ad5c66a4500148faa566e999b2c78a72d1e70.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/59bab67caec1f62c8dfda15ed502b424a35cfafa.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4dd173e0b03a97342ff9c0b4d5470c9271997f97.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/42ce6afbefea4cde53eae848c6de698e48f81f37.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/72fd34291a76e8e459f4b1873721ec71463fa234.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a354ad7e9ef13580cd02e998aaee4d5fb66def25.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9dcdc70dcd6cb8b4e52728e92b498fbaf2aaf560.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7bd53e90b9625c793add2ad200f9fe6e9bc6eb15.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/983b2fe9df48b4d0bdf2647331c60ae0610153b5.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f209161746af02f8ea35a951a866009c6cfd88cd.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b17c67e8b658645d6969094f70500546a90d9a12.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Foundation): Paper 1 Listening - June 2024"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/8866f8b4eb479a9d9c9b8f48fd7507125d03c4a8.pdf",
+    "text": "",
+    "context": [
+     "Candidate material (Foundation): Photo card: Paper 2 Speaking - June 2022"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/df5c8f8753facf7026ecc66e652bb3fab9ab40af.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/3db68f61dcb020ea1e9b0e4a22c0a0ed94f1a8be.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ad6653280aab86e05e7a6a4b807536e7772a9b2a.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -61573,150 +61893,34 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/59bab67caec1f62c8dfda15ed502b424a35cfafa.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ff6ddfb992eb8602fa27917cd8e6d8a0e0937172.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4dd173e0b03a97342ff9c0b4d5470c9271997f97.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/fbbfa886f30e4f7d7fe2c5a3b070cdf07bccbc56.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/42ce6afbefea4cde53eae848c6de698e48f81f37.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/34436eb74e863379db6a2241b93460e52ac1293b.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/72fd34291a76e8e459f4b1873721ec71463fa234.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2ee1154de4e91e6cc78e0f42b85ed9f2c43aa93f.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a354ad7e9ef13580cd02e998aaee4d5fb66def25.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9181b2b8978763de35984fe0df98c1a4d5606d8f.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9dcdc70dcd6cb8b4e52728e92b498fbaf2aaf560.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7bd53e90b9625c793add2ad200f9fe6e9bc6eb15.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/983b2fe9df48b4d0bdf2647331c60ae0610153b5.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f209161746af02f8ea35a951a866009c6cfd88cd.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/b17c67e8b658645d6969094f70500546a90d9a12.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Foundation): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/8866f8b4eb479a9d9c9b8f48fd7507125d03c4a8.pdf",
-    "text": "",
-    "context": [
-     "Candidate material (Foundation): Photo card: Paper 2 Speaking - June 2022"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9984877058ba4d126667a2753ec1d1a26a26d384.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4bab0babd9ab93becf57b0e7d6f11a0cac5dace9.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c3be91b3fe01383db26ca6493d97474bd7a58a54.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/42ad43afa6ee0bf23543771a7476aae341ac2f69.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a891de3b098d6770378772b4f03217d73964414b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/27a1ef0af08c7a267980da757d0b3c0c3fe3a28e.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/8c2bdde498fdd7df257a13bc018eb49336af03b7.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a3c329f03de3ce4e4017c160ca1c67194eb0a434.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/b38c13b0249cd32d9b490f15b6ded9d4a23a6a87.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/386ad5c66a4500148faa566e999b2c78a72d1e70.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 Listening - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9030f6ca8caea6172fad50920094ace26f6f8f9e.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/118cfe6d039d1c4d597fbfed44acfb09cd4bb259.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 3 Reading - June 2024"
-    ],
-    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/4305f31003a6f5eab9d348f962f73e343f7c0f24.pdf",
@@ -61753,162 +61957,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/fbbfa886f30e4f7d7fe2c5a3b070cdf07bccbc56.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/34436eb74e863379db6a2241b93460e52ac1293b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/2ee1154de4e91e6cc78e0f42b85ed9f2c43aa93f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9181b2b8978763de35984fe0df98c1a4d5606d8f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/07654edfecccc7a38adfe4bf7bbed347aea86ebf.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/817be41690c18d5a5b282193701f73d8fab6f4e5.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d7f1f5e3c703706c9e08f85c9ea6760464b98341.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ff6ddfb992eb8602fa27917cd8e6d8a0e0937172.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/df909a317943919f327b289918ea0b4ac9955dc4.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/8fc26a92c5d4b06ca1a9a1379952c287f6b77e85.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/11fbea5cb7e51605ae642750748f2afa6608d880.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0ce5cdc8b251810761dba54d6158a13f2ae68ece.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/522fdd30b2e64a4b3bf0e1cf5310b94bf446a925.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/e7fb387c153516f6eca274cc16c031e7026bfd36.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/727cdb2ec3125ee2dad95e1d4e306b13f89dc18b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/94ec3493e55fc661554b9045517a08cb16617219.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/8aa02c0227b1aee028ef356d44a7db122d80acf3.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f1b17e317bcfbdcb5dd0238c22b9541d72766e5e.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c0a111b4f22827f2ffe2a0f452736d3555953fc0.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/881a7323545268ae7b639eac78e3b9840ef42d64.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1a81c2bd4870bbcfa5d0ccd3fd627d1d021f1160.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/df5c8f8753facf7026ecc66e652bb3fab9ab40af.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/3db68f61dcb020ea1e9b0e4a22c0a0ed94f1a8be.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ad6653280aab86e05e7a6a4b807536e7772a9b2a.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7383c19788a553c3f10ec251d2ca5c12425effaf.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c4e61fbe66ef71b59aab559837e91299809171a0.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/2b44a65836f8d525a7e54529f03912bc328714da.pdf",
     "text": "",
     "context": [],
@@ -61939,55 +61987,13 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/87c502ff0b03dcfb74b85f43784c83a65e603726.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7383c19788a553c3f10ec251d2ca5c12425effaf.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/ea7bca924e902110cdb5680d6ecfe877e6f4d3f2.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/057348ea643c2e012d7414adbf2873f39cc46e28.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/51bf94937daf6b1f437ba3e0e05856aee02247fd.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/90a7b8e1b8ce6e78b702f5f3727747fa14bdaf13.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/82d546b83add8fc7369e63db3e9ea6fce41200fd.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/cf17761bd1d111c7260b392a84c7b6fda0599c83.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bd6f15bf0e20dfdbb5ec15729bc3cb7845322525.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/e652b5a7d9b1cae27d1efde06d7e6548e0c0cca0.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c4e61fbe66ef71b59aab559837e91299809171a0.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -62035,6 +62041,66 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/51bf94937daf6b1f437ba3e0e05856aee02247fd.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/90a7b8e1b8ce6e78b702f5f3727747fa14bdaf13.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/82d546b83add8fc7369e63db3e9ea6fce41200fd.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/cf17761bd1d111c7260b392a84c7b6fda0599c83.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bd6f15bf0e20dfdbb5ec15729bc3cb7845322525.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/e652b5a7d9b1cae27d1efde06d7e6548e0c0cca0.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/87c502ff0b03dcfb74b85f43784c83a65e603726.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/ea7bca924e902110cdb5680d6ecfe877e6f4d3f2.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/057348ea643c2e012d7414adbf2873f39cc46e28.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/81fad5499190c06b5a46bb60a627e8ee17955f7c.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/656ba763c9de14f8f294bec3dbffc68f7c0c249a.pdf",
     "text": "",
     "context": [],
@@ -62048,12 +62114,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/019fd2d11b7e15956f90f214fb8e6aeb5e9a5e4e.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/81fad5499190c06b5a46bb60a627e8ee17955f7c.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -62667,12 +62727,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/41c4b3e8fcfd678b03c9455881144ae68d74f3e5.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/d6f9edf0b0ac0dcc459fa48b09a3c5642af71c95.pdf",
     "text": "",
     "context": [],
@@ -63142,6 +63196,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/d023b7d23096b83805741a41c935c99d5c438e2d.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/41c4b3e8fcfd678b03c9455881144ae68d74f3e5.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -65322,7 +65382,7 @@
     "url": "https://www.aqa.org.uk/files/resources.science.AQA-8464-RIS-2019_PDF/32b0f889f137b1b15c0a0b5b19ebd810ff367454.pdf",
     "text": "Insight report: results at a glance - June 2019 - GCSE Combined Science: Trilogy 8464 GCSE Combined Science: Trilogy • PDF • 480.13 KB • Published: 17 Sep 2019",
     "context": [
-     "Question paper ( Modified A4 18pt) (Higher): Paper 1 Physics - June 2024 - Science",
+     "Insert (Modified A4 18pt) (Foundation; Higher) : equations sheet - June 2022 - Physics",
      "Explore your results with Data Insights",
      "10"
     ],
@@ -65339,7 +65399,21 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d5cf018591b8963b57e79a1065341485e5a898ba.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Foundation): Paper 1 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/936323a2270f53f49ab862438d162b66c546bfa5.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/442d64cb2019ba3c7d27b78aefc9685bbc1597b3.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -65349,76 +65423,6 @@
     "text": "",
     "context": [
      "Mark scheme (Higher): Paper 2 Chemistry - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/442d64cb2019ba3c7d27b78aefc9685bbc1597b3.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f6ae968b094c13c675bd2e4ce6e82c920c0a23ce.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 1 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/499715589c92d30c59e08f3b860fb9780dbc2e2a.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 2 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/18ca5ca7f9613dc69f421ea88f58c237ca680a92.pdf",
-    "text": "",
-    "context": [
-     "Insert (Foundation): Paper 2 Chemistry - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c7cef3e5ac05f8b1180b1ec9e37972d13fe50429.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 2 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d5cf018591b8963b57e79a1065341485e5a898ba.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Foundation): Paper 1 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/22263e6bfd1f0c54fb7158c735f4caba44f58b2c.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 2 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/43e367a0282ef3fd7595ae7f6935a8f0b9a426dc.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 2 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9555e568f9626fb73491b7a1d9abf678d95f70bc.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 2 Chemistry - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -65439,6 +65443,62 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a8c7038293db49e87642a9e763638727fbae1286.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Foundation): Paper 1 Biology - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/499715589c92d30c59e08f3b860fb9780dbc2e2a.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 2 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c7cef3e5ac05f8b1180b1ec9e37972d13fe50429.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 2 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/43e367a0282ef3fd7595ae7f6935a8f0b9a426dc.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 2 Biology - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/22263e6bfd1f0c54fb7158c735f4caba44f58b2c.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 2 Biology - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9555e568f9626fb73491b7a1d9abf678d95f70bc.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 2 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f6ae968b094c13c675bd2e4ce6e82c920c0a23ce.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 1 Biology - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/1ef695e518420a8a41ede4fbb5368380454c18ee.pdf",
     "text": "",
     "context": [
@@ -65453,6 +65513,102 @@
      "Question paper (Higher): Paper 2 Physics - June 2025"
     ],
     "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9cc30d4bff240848dd1f864d89df03a9484dce95.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 2 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/41e2d00e91fc885a46d0df9ae85309a740c061d3.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 1 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/0830e28c5c467b0194cb0ea4a1f77b0def2331b9.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Foundation): Paper 2 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/52fe830fc85cae63bc7df51b4104275837abba61.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Foundation): Paper 1 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/443d1b55eb5d5071ef530a684092dd5ebb493c59.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 1 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4f1159c009450178f2d4b11c66d93334a807345f.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bc69c89df31a9a4805e1948984dde3080aa1168a.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/2282a969b76d3c5797cbff5158399016df070696.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1140303f78f9b9cc62cddcb73c6eacb41ee0a470.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/18ca5ca7f9613dc69f421ea88f58c237ca680a92.pdf",
+    "text": "",
+    "context": [
+     "Insert (Foundation): Paper 2 Chemistry - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/66bbb178404c1bd5b677c6506d57e679b2821fab.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Foundation): Paper 1 Biology - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/15e37eb2c19dd8e01efb652824d804c3ac2027e2.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/afe4c169d2ce96e8b9322b0a58f93fb4cd3fb076.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/5a84b4dfab2bf60404621638058e3b8cfdc811ed.pdf",
@@ -65475,12 +65631,10 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9cc30d4bff240848dd1f864d89df03a9484dce95.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/eafb61982f3fd5703b37564f8b411b55902002df.pdf",
     "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 2 Chemistry - June 2025"
-    ],
-    "why": "could not work out doc type"
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/41426e706d5e33bc15d4763051c941b36985eed7.pdf",
@@ -65491,75 +65645,13 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/eafb61982f3fd5703b37564f8b411b55902002df.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/e2f07125677d4db67412f2f903d6ab49bbdf2fa2.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/64e470935a0d6b05f716ab5c877221fb7955ef0c.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/41e2d00e91fc885a46d0df9ae85309a740c061d3.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 1 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/cc4072c45b8a06d4ce431b612210d599ad08f714.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 1 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/443d1b55eb5d5071ef530a684092dd5ebb493c59.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 1 Chemistry - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4847ca8961b6fa99dace2049737eaad5d76fff2a.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4f1159c009450178f2d4b11c66d93334a807345f.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 Chemistry - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bc69c89df31a9a4805e1948984dde3080aa1168a.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/4d7c2769a43bd9bc091a428dea221d3251fdb74e.pdf",
-    "text": "",
-    "context": [
-     "Insert (Foundation): Paper 1 Physics - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/e2f07125677d4db67412f2f903d6ab49bbdf2fa2.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -65595,6 +65687,22 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4847ca8961b6fa99dace2049737eaad5d76fff2a.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 Biology - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/cc4072c45b8a06d4ce431b612210d599ad08f714.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 1 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/6ba459362d2807112bdc15550f69a4960eece8da.pdf",
     "text": "",
     "context": [
@@ -65611,30 +65719,20 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/4d7c2769a43bd9bc091a428dea221d3251fdb74e.pdf",
+    "text": "",
+    "context": [
+     "Insert (Foundation): Paper 1 Physics - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/c72b147aaf5bbe7a2df6b5a6b9820a3b64dfd459.pdf",
     "text": "",
     "context": [
      "Insert (Foundation): Paper 1 Chemistry - June 2025"
     ],
     "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/799b6708084fc1dbc7cd44fbe714f0eb4334478a.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/7553706450ba0348a59b73e3dda1269f5ac25d3b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/93db1d6986676a41e1c828250028b078484f06cf.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/2ad3c9b46513caa70e678d411ee5bc6868ff3979.pdf",
@@ -65644,18 +65742,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/1f695fa647609d8e1e3e2480907c4e1d9814949f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/2282a969b76d3c5797cbff5158399016df070696.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1140303f78f9b9cc62cddcb73c6eacb41ee0a470.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -65685,42 +65771,16 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/0830e28c5c467b0194cb0ea4a1f77b0def2331b9.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/799b6708084fc1dbc7cd44fbe714f0eb4334478a.pdf",
     "text": "",
-    "context": [
-     "Mark scheme (Foundation): Paper 2 Chemistry - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a8c7038293db49e87642a9e763638727fbae1286.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Foundation): Paper 1 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/66bbb178404c1bd5b677c6506d57e679b2821fab.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Foundation): Paper 1 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/9df4786f4814b7e0efa52bd6cb33d538f1a8243a.pdf",
     "text": "",
     "context": [
      "Question paper (Foundation): Paper 2 Biology - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/52fe830fc85cae63bc7df51b4104275837abba61.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Foundation): Paper 1 Chemistry - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -65733,37 +65793,13 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/53ad6a26485e7c9c5caf5c3411d3ed99e0a11ea3.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/7553706450ba0348a59b73e3dda1269f5ac25d3b.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/bae7e15087eacaa9765c45ff5c4787cef97aab5b.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c3f850f424afe9593401338e482f6faf32e7ab69.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/5f8bd169dfc64f9e5feac4cd776153ff18d6b17f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/41c4b3e8fcfd678b03c9455881144ae68d74f3e5.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/10d35a565fbb6f40581134253b8cf35bc265a183.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/93db1d6986676a41e1c828250028b078484f06cf.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -65782,18 +65818,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/e31a1a687925134f27784ee606401ff4bf7dafd4.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/15e37eb2c19dd8e01efb652824d804c3ac2027e2.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/afe4c169d2ce96e8b9322b0a58f93fb4cd3fb076.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -65879,6 +65903,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/53ad6a26485e7c9c5caf5c3411d3ed99e0a11ea3.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/9e97767125f79cc3f5f21511fe9e8dfbbced66fc.pdf",
     "text": "",
     "context": [],
@@ -65916,6 +65946,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/7be6bc2b67b8e52e04897dfeebf13d2082840d9d.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/10d35a565fbb6f40581134253b8cf35bc265a183.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -66041,6 +66077,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/bae7e15087eacaa9765c45ff5c4787cef97aab5b.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/bcd60099c73a2a5c4f29229f68961e9a8f78df09.pdf",
     "text": "",
     "context": [],
@@ -66072,6 +66114,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/4ba36d1296b8b00debdbca594f8e502c14b703ea.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c3f850f424afe9593401338e482f6faf32e7ab69.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -66114,6 +66162,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/9b2d02c32b2d5b07e3913b3c981181bf0b47c8d6.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/5f8bd169dfc64f9e5feac4cd776153ff18d6b17f.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -67315,6 +67369,12 @@
      "Question paper ( Modified A4 18pt) (Higher): Paper 1 Physics - June 2024"
     ],
     "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/41c4b3e8fcfd678b03c9455881144ae68d74f3e5.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/32b0f889f137b1b15c0a0b5b19ebd810ff367454.pdf",
@@ -68976,8 +69036,8 @@
    "read 56 pages of results"
   ],
   "doc_types": {
-   "question_paper": 148,
    "mark_scheme": 148,
+   "question_paper": 148,
    "insert": 28,
    "examiner_report": 124
   },
@@ -70129,6 +70189,14 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/fb23bd3ad5171cd6010a07354780484d166f5a41.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/37b6bd9c7478c0e276e5193980e73aae3df95951.pdf",
     "text": "",
     "context": [],
@@ -70157,14 +70225,6 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/fb23bd3ad5171cd6010a07354780484d166f5a41.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/41c5edf1e8f0535d24265e5ad60fe8ca4b195449.pdf",
@@ -72008,25 +72068,13 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/b751f11daf7a5c47825d968601d151b7ad80b2ad.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/577bf038cab56cf0525d80ff2328e04818e302ae.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c74afbe1f3124072eaf2bfe246e619c631ee34bb.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/d50e31ae4519626e04932ddbaed5e5886b51bac8.pdf",
+    "url": "https://cdn.sanity.io/files/p28bar15/green/b751f11daf7a5c47825d968601d151b7ad80b2ad.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -72038,19 +72086,25 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/fec031c241c95c0df79dbe732fcf0342a22cae4c.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/2ff0fa42fb06272872f84fc7be38bb580f7f864d.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/fec031c241c95c0df79dbe732fcf0342a22cae4c.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/77e2132aa36f718b5d83855a457edfa01e4649b1.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c74afbe1f3124072eaf2bfe246e619c631ee34bb.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -72075,6 +72129,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/36dadca33c2f23a32acd7087f3d5e8b23ff15553.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/d50e31ae4519626e04932ddbaed5e5886b51bac8.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -81824,22 +81884,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/c08bff2dd77ec7384f09d3a6db77a4bde9435176.pdf",
-    "text": "",
-    "context": [
-     "Question paper (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/964eb4c945ed6fdd78535806be65d1963b6396cf.pdf",
-    "text": "",
-    "context": [
-     "Mark scheme (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/abdfc90c249bc74d683e17dc34131d9912d0163d.pdf",
     "text": "",
     "context": [
@@ -81888,6 +81932,22 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/c08bff2dd77ec7384f09d3a6db77a4bde9435176.pdf",
+    "text": "",
+    "context": [
+     "Question paper (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/964eb4c945ed6fdd78535806be65d1963b6396cf.pdf",
+    "text": "",
+    "context": [
+     "Mark scheme (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/3079bd0b0bf255ac16e714fa5ce29db1a8ed5ee8.pdf",
     "text": "",
     "context": [
@@ -81910,36 +81970,6 @@
     "why": "could not work out doc type and series"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a3d5ef539ca38e622dffd5367814d4f27a01ca6f.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/1c3e60b181036bcbc2e37485aaaf446ba5f34d9f.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f129a4d7c8cd3d148b6247f8acf9274b4f026687.pdf",
-    "text": "",
-    "context": [
-     "Insert (Higher): Paper 2 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/65ad571eae3075898c98e438b558c8a5de28afa2.pdf",
-    "text": "",
-    "context": [
-     "Insert (Modified A4 18pt) (Higher): Paper 1 - June 2025"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/3f135322537e2c1a6a08e1b575d97b02406bd1b9.pdf",
     "text": "",
     "context": [],
@@ -81952,6 +81982,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a3d5ef539ca38e622dffd5367814d4f27a01ca6f.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/864c92bd953e37f8f5d087b2c09024cc77615606.pdf",
     "text": "",
     "context": [],
@@ -81959,18 +81995,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/eb8f2d852f7db75838b9ec4aab15f6d478c34541.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/3e1943a268d3dbee2b4c93fc89b0629fe6735611.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/a26bb85f09fa4a6965ce265fbfe670a57a1154a1.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -82018,6 +82042,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/3e1943a268d3dbee2b4c93fc89b0629fe6735611.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/377c5c3536040f1291bed68143761e5d3fba8e0d.pdf",
     "text": "",
     "context": [],
@@ -82049,6 +82079,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/3fac4847ee3e0e6b4aaece44ee022991cfb302b9.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/a26bb85f09fa4a6965ce265fbfe670a57a1154a1.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -82448,6 +82484,14 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/1c3e60b181036bcbc2e37485aaaf446ba5f34d9f.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/8e586b4f803c45798d2f5e9e0ba5c1690b5d56b5.pdf",
     "text": "",
     "context": [],
@@ -82488,6 +82532,14 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f129a4d7c8cd3d148b6247f8acf9274b4f026687.pdf",
+    "text": "",
+    "context": [
+     "Insert (Higher): Paper 2 - June 2025"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/f36f3fedc2db8a3ce8d8f242407181bb81021c69.pdf",
@@ -83006,6 +83058,14 @@
     "text": "",
     "context": [
      "Examiner report (Foundation): Paper 1 - June 2025"
+    ],
+    "why": "could not work out doc type"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/65ad571eae3075898c98e438b558c8a5de28afa2.pdf",
+    "text": "",
+    "context": [
+     "Insert (Modified A4 18pt) (Higher): Paper 1 - June 2025"
     ],
     "why": "could not work out doc type"
    },
@@ -86151,9 +86211,9 @@
     "url": "https://www.aqa.org.uk/files/resources.rs.AQA-8061-8062-8063-RIS-2019_PDF/526aa952ac52d38437192417ee613f6b3a87ec9a.pdf",
     "text": "Insight report: results at a glance - June 2019 - Religious Studies PDF • 500.42 KB • Published: 17 Sep 2019",
     "context": [
+     "Question paper: Paper 1 Option 4 The study of religions (Hinduism) - June 2022 - Religious Studies",
      "Explore your results with Data Insights",
-     "10",
-     "GCSE Religious Studies8062"
+     "10"
     ],
     "why": "could not work out doc type"
    },
@@ -86194,6 +86254,12 @@
     "why": "could not work out doc type"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/f918afcf91cdf6ba13f7ae723890f074a1ecb484.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/c0339ed81d9cd49663a1ac9d556875831cd99b24.pdf",
     "text": "",
     "context": [
@@ -86226,26 +86292,6 @@
     "why": "could not work out doc type"
    },
    {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/97def0be5689ef1fcd8bce9253235db0c851f424.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/33c3b4e98c564dc8a7c97b3339e48b03d8aa5901.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/9df47a25793280d9e7296d7d97366d9170a65b11.pdf",
-    "text": "",
-    "context": [
-     "Question paper: Paper 1 Option 3 The study of religions (Christianity) - June 2024"
-    ],
-    "why": "could not work out doc type"
-   },
-   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/ca985272cb3fce64e31f311bd77771519da1addb.pdf",
     "text": "",
     "context": [],
@@ -86264,6 +86310,12 @@
     "why": "could not work out doc type and series"
    },
    {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/97def0be5689ef1fcd8bce9253235db0c851f424.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
     "url": "https://cdn.sanity.io/files/p28bar15/green/a615552440ae5092434e590be130a3f3e5d73135.pdf",
     "text": "",
     "context": [],
@@ -86271,12 +86323,6 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/865f087c3321b7e3e1a6caacd1971765180a3368.pdf",
-    "text": "",
-    "context": [],
-    "why": "could not work out doc type and series"
-   },
-   {
-    "url": "https://cdn.sanity.io/files/p28bar15/green/f918afcf91cdf6ba13f7ae723890f074a1ecb484.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -86325,6 +86371,12 @@
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/44aed056bcec59d63d71976dfa73d9b3b8d53be7.pdf",
+    "text": "",
+    "context": [],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/33c3b4e98c564dc8a7c97b3339e48b03d8aa5901.pdf",
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
@@ -86658,6 +86710,14 @@
     "text": "",
     "context": [],
     "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/p28bar15/green/9df47a25793280d9e7296d7d97366d9170a65b11.pdf",
+    "text": "",
+    "context": [
+     "Question paper: Paper 1 Option 3 The study of religions (Christianity) - June 2024"
+    ],
+    "why": "could not work out doc type"
    },
    {
     "url": "https://cdn.sanity.io/files/p28bar15/green/13050f3703b74e5e7c281272fbc70d0c450a7488.pdf",
@@ -88126,8 +88186,8 @@
   ],
   "doc_types": {
    "question_paper": 86,
-   "mark_scheme": 87,
-   "examiner_report": 66
+   "examiner_report": 66,
+   "mark_scheme": 87
   },
   "series": [
    "June 2025",
@@ -102463,11 +102523,11 @@
   }
  },
  {
-  "seed": "ocr-a-level-sociology-h583",
+  "seed": "ocr-a-level-sociology-h183-h583",
   "board": "OCR",
-  "url": "https://www.ocr.org.uk/qualifications/as-and-a-level/sociology-h583-from-2027/assessment/",
+  "url": "https://www.ocr.org.uk/qualifications/as-and-a-level/sociology-h183-h583-from-2027/assessment/",
   "mode": "static",
-  "links": 3,
+  "links": 5,
   "kept": 0,
   "skipped": {},
   "unclassified": [
@@ -102476,6 +102536,7 @@
     "text": "Socialisation, culture and identity",
     "context": [
      "Sample assessment materials",
+     "AS Level",
      "Assessment"
     ],
     "why": "could not work out doc type and series"
@@ -102485,6 +102546,7 @@
     "text": "Researching and understanding social inequalities",
     "context": [
      "Sample assessment materials",
+     "AS Level",
      "Assessment"
     ],
     "why": "could not work out doc type and series"
@@ -102494,6 +102556,27 @@
     "text": "Debates in contemporary society",
     "context": [
      "Sample assessment materials",
+     "AS Level",
+     "Assessment"
+    ],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://www.ocr.org.uk/Images/766823-socialisation-culture-and-identity.pdf",
+    "text": "Socialisation, culture and identity",
+    "context": [
+     "Sample assessment materials",
+     "AS Level",
+     "Assessment"
+    ],
+    "why": "could not work out doc type and series"
+   },
+   {
+    "url": "https://www.ocr.org.uk/Images/766824-researching-and-understanding-social-inequalities.pdf",
+    "text": "Researching and understanding social inequalities",
+    "context": [
+     "Sample assessment materials",
+     "AS Level",
      "Assessment"
     ],
     "why": "could not work out doc type and series"
