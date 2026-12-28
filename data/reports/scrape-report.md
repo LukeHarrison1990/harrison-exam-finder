@@ -1,11 +1,11 @@
 # Scrape report
 
-Generated 2026-12-21T11:54:22+00:00
+Generated 2026-12-28T12:51:18+00:00
 
 - Pages read: 283
 - Working well: 159
 - Need attention: 124
-- Documents kept: 24836
+- Documents kept: 24844
 
 ## Qualifications found
 
@@ -22,10 +22,10 @@ Generated 2026-12-21T11:54:22+00:00
 | aqa-gcse-biology-8461 | 368 | 124 | 140 | Many unclassified links |
 | aqa-gcse-chemistry-8462 | 515 | 169 | 195 | Many unclassified links |
 | aqa-gcse-english-language-8700 | 463 | 125 | 202 | Many unclassified links |
-| aqa-gcse-english-literature-8702 | 246 | 84 | 98 | Many unclassified links |
+| aqa-gcse-english-literature-8702 | 246 | 86 | 94 | Many unclassified links |
 | aqa-gcse-geography-8035 | 438 | 110 | 173 | Many unclassified links |
 | aqa-gcse-history-8145 | 1684 | 460 | 591 | Many unclassified links |
-| aqa-gcse-mathematics-8300 | 1396 | 490 | 500 | Many unclassified links |
+| aqa-gcse-mathematics-8300 | 1391 | 496 | 500 | Many unclassified links |
 | aqa-a-level-biology-7402 | 328 | 120 | 121 | Many unclassified links |
 | aqa-a-level-business-new-7138 | 42 | 0 | 16 | Links found but none classified |
 | aqa-a-level-chemistry-7405 | 550 | 179 | 201 | Many unclassified links |
@@ -151,10 +151,10 @@ Generated 2026-12-21T11:54:22+00:00
 | aqa-gcse-biology-8461 | 368 | 124 | June 2018 to June 2025 | stopped paging after page 15: Next button could not be clicked; read 15 pages of results |
 | aqa-gcse-chemistry-8462 | 515 | 169 | June 2018 to June 2025 | stopped paging after page 20: Next button could not be clicked; read 20 pages of results |
 | aqa-gcse-english-language-8700 | 463 | 125 | June 2018 to November 2025 | stopped paging after page 20: Next button could not be clicked; read 20 pages of results |
-| aqa-gcse-english-literature-8702 | 246 | 84 | June 2018 to June 2025 | stopped paging after page 10: Next button could not be clicked; read 10 pages of results |
+| aqa-gcse-english-literature-8702 | 246 | 86 | June 2018 to June 2025 | stopped paging after page 10: Next button could not be clicked; read 10 pages of results |
 | aqa-gcse-geography-8035 | 438 | 110 | November 2020 to June 2025 | stopped paging after page 18: Next button could not be clicked; read 18 pages of results |
 | aqa-gcse-history-8145 | 1684 | 460 | June 2009 to June 2025 | read 60 pages of results |
-| aqa-gcse-mathematics-8300 | 1396 | 490 | June 2017 to November 2025 | read 60 pages of results |
+| aqa-gcse-mathematics-8300 | 1391 | 496 | June 2017 to November 2025 | read 60 pages of results |
 | aqa-a-level-biology-7402 | 328 | 120 | June 2017 to June 2025 | stopped paging after page 13: Next button could not be clicked; read 13 pages of results |
 | aqa-a-level-business-new-7138 | 42 | 0 | - | stopped paging after page 3: Next button could not be clicked; read 3 pages of results |
 | aqa-a-level-chemistry-7405 | 550 | 179 | June 2017 to June 2025 | stopped paging after page 21: Next button could not be clicked; read 21 pages of results |
@@ -439,16 +439,16 @@ Source: https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/assessment-res
 - Levels: {'GCSE': 124}
 - Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 104}
 - Unclassified samples (of 140):
-  - `Insight report: results at a glance - June 2019 - Biology GCSE Biology • PDF • 395.31 KB • Published: 17 Sep 2019` - could not work out doc type - context: Build science resources in minutes with Exampro > 10 > GCSE Biology8461 - https://www.aqa.org.uk/files/resources.biology.AQA-8461-RIS-2019_PDF/83f93b9329614c975ac2eb2715f55cf53d83964c.pdf
+  - `Insight report: results at a glance - June 2019 - Biology GCSE Biology • PDF • 395.31 KB • Published: 17 Sep 2019` - could not work out doc type - context: Question paper (Modified A4 18pt) (Foundation) : Paper 1 - November 2020 - Biology > Build science resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.biology.AQA-8461-RIS-2019_PDF/83f93b9329614c975ac2eb2715f55cf53d83964c.pdf
   - `Insight report: results at a glance - June 2018 - Biology GCSE Biology • PDF • 1.08 MB • Published: 05 Jan 2019` - could not work out doc type - context: Question paper (Modified A4 18pt) (Foundation) : Paper 2 - November 2021 - Biology > Build science resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.biology.AQA-8461-RIS_PDF/f53e51c8f1c40b7f66a22384b265fd46ee84faf5.pdf
   - `(no text)` - could not work out doc type - context: Question paper (Higher): Paper 1 - June 2025 - https://cdn.sanity.io/files/p28bar15/green/47dfa73fc713780cb812441c8b01c7fd9fb7206f.pdf
   - `(no text)` - could not work out doc type - context: Question paper (Higher): Paper 2 - June 2024 - https://cdn.sanity.io/files/p28bar15/green/dfafe238a1ff1ec7e60abaa5bed6107cecc4e382.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/bbfe6ac78c52a384e4e8aa57e24d651f950329d1.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/b9a9417f5d544beba8dae16fc3c10582ee5769e0.pdf
   - `(no text)` - could not work out doc type - context: Mark scheme (Higher): Paper 1 - June 2025 - https://cdn.sanity.io/files/p28bar15/green/107c6e676d1afbe16dd83555c05fdd63013345a1.pdf
-  - `(no text)` - could not work out doc type - context: Question paper (Foundation): Paper 2 - June 2025 - https://cdn.sanity.io/files/p28bar15/green/41c34dc473b11ba6d0bd21ec5d885730c20fd4ce.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/75dd1b43909fec5f2265dbec4ae496ab2858df10.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/ee5dc019ad7306f397c539d30ceeaf1ca20f2298.pdf
+  - `(no text)` - could not work out doc type - context: Question paper (Foundation): Paper 2 - June 2025 - https://cdn.sanity.io/files/p28bar15/green/41c34dc473b11ba6d0bd21ec5d885730c20fd4ce.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/88dc2e852403fdaff9a4d39329da9ba0ade197aa.pdf
 
 ### aqa-gcse-chemistry-8462
 
@@ -464,9 +464,9 @@ Source: https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/assessment
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/c586a6747c7a8b6c8f71bfc687df95d248b4a913.pdf
   - `(no text)` - could not work out doc type - context: Question paper (Higher): Paper 1 - June 2024 - https://cdn.sanity.io/files/p28bar15/green/eb7cb6b60d9dc2a5a58f7411da7a2d1dc5986518.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/799a81e2160f2f64faea8f4e276e0491077b9bf5.pdf
-  - `(no text)` - could not work out doc type - context: Insert (Foundation): Paper 2 - June 2024 - https://cdn.sanity.io/files/p28bar15/green/9f53d440c6d373c09819095025430a777c45dbd9.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/0540606fa2be29d160026552d96f43bb8e1c0a28.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/bc2dcb29d03a5c365aa7f3f500eb3a449232e6d0.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/4e61127707765cfcb4bf2093f1781fc8aa9f6908.pdf
 
 ### aqa-gcse-english-language-8700
 
@@ -476,8 +476,8 @@ Source: https://www.aqa.org.uk/subjects/english/gcse/english-8700/assessment-res
 - Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 136}
 - Unclassified samples (of 202):
   - `Results snapshot - November 2023 - GCSE English Language 8700 GCSE English Language • PDF • 2 MB • Published: 23 Feb 2024` - could not work out doc type - context: Insert (Modified A4 18pt): Paper 1 Explorations in creative reading & writing -Sample set 1 June 2023 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-8700-RS-NOV23_PDF/e5bf51dc69e421e65d8537e3c0eaebc4037811a3.pdf
-  - `GCSE English Language Exam Timing Ideas - English GCSE English Language • PDF • 1.19 MB • Published: 21 Oct 2024` - could not work out doc type - context: Build English resources in minutes with Exampro > 10 > GCSE English Language8700 - https://www.aqa.org.uk/files/resources.english.AQA-GCSE-ENG-PTT-TIMING_PDF/3e41be8907bef18ad78ed0a2cc3cdd1bdc601214.pdf
-  - `Insight report: results at a glance - June 2019 - GCSE English Language 8700 GCSE English Language • PDF • 351.29 KB • Published: 17 Sep 2019` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 1 Explorations in creative reading and writing - June 2023 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-8700-RIS-2019_PDF/812f9dc8fa1f836751d0d0c98e90d2bc4568f0b5.pdf
+  - `GCSE English Language Exam Timing Ideas - English GCSE English Language • PDF • 1.19 MB • Published: 21 Oct 2024` - could not work out doc type - context: Question paper: Paper 1 Explorations in creative reading and writing - June 2025 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-GCSE-ENG-PTT-TIMING_PDF/3e41be8907bef18ad78ed0a2cc3cdd1bdc601214.pdf
+  - `Insight report: results at a glance - June 2019 - GCSE English Language 8700 GCSE English Language • PDF • 351.29 KB • Published: 17 Sep 2019` - could not work out doc type - context: Insert: Paper 2 Writers viewpoints and perspectives - June 2025 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-8700-RIS-2019_PDF/812f9dc8fa1f836751d0d0c98e90d2bc4568f0b5.pdf
   - `Insight report: results at a glance - June 2018 - English GCSE English Language • PDF • 835.34 KB • Published: 19 Oct 2018` - could not work out doc type - context: Insight report: results at a glance - June 2019 - GCSE English Language 8700 > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-8700-RIS_PDF/fb354f01a9c54b44d2ae41df8da2a3e33d4e9ad7.pdf
   - `GCSE English - English GCSE English Language • PDF • 547.81 KB • Published: 07 Jun 2016` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 2 Writers’ viewpoints and perspectives - November 2020 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-GCSE-ENG-PTT-SYMMETRY_PDF/90bbd8092135f50873626fc6a9515d69b1e24930.pdf
   - `Results snapshot - November 2023 GCSE English Language • PDF • 2 MB` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 1 Explorations in creative reading and writing - November 2022 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/eef74eba-ef43-4d89-80ae-2f55688dbdf5/e5bf51dc69e421e65d8537e3c0eaebc4037811a3.pdf
@@ -489,20 +489,20 @@ Source: https://www.aqa.org.uk/subjects/english/gcse/english-8700/assessment-res
 ### aqa-gcse-english-literature-8702
 
 Source: https://www.aqa.org.uk/subjects/english/gcse/english-8702/assessment-resources (browser)
-- Document types: {'question_paper': 28, 'mark_scheme': 28, 'examiner_report': 28}
-- Levels: {'GCSE': 84}
-- Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 64}
-- Unclassified samples (of 98):
+- Document types: {'question_paper': 28, 'mark_scheme': 28, 'examiner_report': 30}
+- Levels: {'GCSE': 86}
+- Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 66}
+- Unclassified samples (of 94):
   - `Insight report: results at a glance - June 2019 - GCSE English Literature 8702 GCSE English Literature • PDF • 427.35 KB • Published: 17 Sep 2019` - could not work out doc type - context: Question paper (Modified A4 18pt): Paper 1M Modern prose and drama - June 2022 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-8702-RIS-2019_PDF/2b380eeefdc237e9042cc41a7ee4fb8df14bdf57.pdf
   - `Insight report: results at a glance - June 2018 - English GCSE English Literature • PDF • 1.11 MB • Published: 09 Jan 2018` - could not work out doc type - context: Examiner report: Paper 1P Poetry anthology - November 2021 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.english.AQA-8702-RIS_PDF/f9f19a94148bf1b60a132557245645d4e8d98a7c.pdf
-  - `Answers and commentary: A Taste of Honey - English GCSE English Literature • PDF • 660.23 KB • Published: 15 May 2026` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 1 Shakespeare and the 19th-century novel - June 2025 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/cdb8e145-2a83-4719-b644-2724ea7cff67/51a6be2e4b345e8d2109afac60b1072310153e45.pdf
-  - `Answers and commentary: Anita and Me - English GCSE English Literature • PDF • 673.43 KB • Published: 15 May 2026` - could not work out doc type - context: Answers and commentary: A Taste of Honey - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/65df520e-fbfb-4f26-8642-0d530bbd1691/d762a5f05b829cf8f599d6b973bfc46f44fe3733.pdf
-  - `Answers and commentary: DNA - English GCSE English Literature • PDF • 664.03 KB • Published: 15 May 2026` - could not work out doc type - context: Answers and commentary: Anita and Me - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/acfb0678-c072-437b-9b9d-fb10438ab6ab/1247e8a4d4e479270a1e207e95029454509ce8b9.pdf
-  - `Answers and commentary: Pigeon English - English GCSE English Literature • PDF • 683.82 KB • Published: 15 May 2026` - could not work out doc type - context: Answers and commentary: DNA - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/da3e2613-14c0-4ef9-8784-c1ab33cd3586/e55a8cb5499f99336a3c4aca983c172cbe26eca3.pdf
-  - `(no text)` - could not work out doc type - context: Question paper: Paper 2 Modern texts and poetry - June 2024 - https://cdn.sanity.io/files/p28bar15/green/965db89cef3e80149294aa1d241ca11f4c296fcc.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/7c6b3190644e8fe887df95aac8709d6815996a9a.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/3c014b4237d2e5f531a7eaa7131af9a15bac8085.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/6b6ad6d5656c8f43735703b17c9ca2c17e76b436.pdf
+  - `(no text)` - could not work out doc type - context: Question paper: Paper 1 Shakespeare and the 19th-century novel - June 2025 - https://cdn.sanity.io/files/p28bar15/green/8751b63839666230833bae71b052dde9bb60f492.pdf
+  - `(no text)` - could not work out doc type - context: Mark scheme: Paper 1 Shakespeare and the 19th-century novel - June 2025 - https://cdn.sanity.io/files/p28bar15/green/2963f9403378e2816a2606a45366dde1934b9a69.pdf
+  - `(no text)` - could not work out doc type - context: Question paper: Paper 2 Modern texts and poetry - June 2025 - https://cdn.sanity.io/files/p28bar15/green/3f417b090f10ffc94943d0ba2ec6450b5f06fb2b.pdf
+  - `(no text)` - could not work out doc type - context: Mark scheme: Paper 2 Modern texts and poetry - June 2025 - https://cdn.sanity.io/files/p28bar15/green/49efd01e02032667f676ec38406415c17aaed3db.pdf
+  - `(no text)` - could not work out doc type - context: Examiner report: Paper 2 Modern texts and poetry - June 2025 - https://cdn.sanity.io/files/p28bar15/green/e5fd19f07aa4be3c7c84ee3edd7de7c199170ce8.pdf
+  - `(no text)` - could not work out doc type - context: Question paper (Modified A4 18pt): Paper 2 Modern texts and poetry - June 2025 - https://cdn.sanity.io/files/p28bar15/green/1e6ca9f6bacfba022886bf7ddf7a72afccf6e67b.pdf
+  - `(no text)` - could not work out doc type - context: Question paper (Modified A4 18pt): Paper 1 Shakespeare and the 19th-century novel - June 2025 - https://cdn.sanity.io/files/p28bar15/green/959570c1b8c034ec069bfd2260c7b4f51c18c882.pdf
+  - `(no text)` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 1 Shakespeare and the 19th-century novel - June 2025 - https://cdn.sanity.io/files/p28bar15/green/88b84de2ae3fa4767841691d420c2df97374053d.pdf
 
 ### aqa-gcse-geography-8035
 
@@ -537,19 +537,19 @@ Source: https://www.aqa.org.uk/subjects/history/gcse/history-8145/assessment-res
   - `(no text)` - could not work out doc type - context: Mark scheme: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025 - https://cdn.sanity.io/files/p28bar15/green/1a4e8e54ec9694b8a5ef2e4fd09afeb52eeb8824.pdf
   - `(no text)` - could not work out doc type - context: Question paper: Paper 1 Section A Option B Germany, 1890-1945: Democracy and dictatorship - June 2025 - https://cdn.sanity.io/files/p28bar15/green/295bc40a1abb63b738d14451aba0166b89b552ae.pdf
   - `(no text)` - could not work out doc type - context: Question paper: Paper 2 Section A Option A Britain: Health and the people: c1000 to the present day - June 2025 - https://cdn.sanity.io/files/p28bar15/green/948141b48e3bdda25517a72c9a98271ad86b71bf.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/86ba3a0056d4e4db13d278c9b65087906a9b752a.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/626fb4ddbe0574c26d747b7f308f19e15fde612a.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/feb589e8d2692a63533e12af5f2a44f177601f05.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/6e815f9258679eecd07c0cfc76ffaf65e5d28723.pdf
 
 ### aqa-gcse-mathematics-8300
 
 Source: https://www.aqa.org.uk/subjects/mathematics/gcse/mathematics-8300/assessment-resources (browser)
-- Document types: {'question_paper': 164, 'insert': 29, 'mark_scheme': 165, 'examiner_report': 132}
-- Levels: {'GCSE': 490}
-- Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 406}
+- Document types: {'question_paper': 170, 'insert': 29, 'mark_scheme': 165, 'examiner_report': 132}
+- Levels: {'GCSE': 496}
+- Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 395}
 - Unclassified samples (of 500):
-  - `Results snapshot - November 2023 - Mathematics GCSE Mathematics • PDF • 2.46 MB • Published: 23 Feb 2024 Exam preparation Analysis` - could not work out doc type - context: Build maths resources in minutes with Exampro > 10 > GCSE Mathematics8300 - https://www.aqa.org.uk/files/resources.mathematics.AQA-8300-RS-NOV23_PDF/3482ee998fb51bb7ac17d1d017607608534b7686.pdf
+  - `Results snapshot - November 2023 - Mathematics GCSE Mathematics • PDF • 2.46 MB • Published: 23 Feb 2024 Exam preparation Analysis` - could not work out doc type - context: Question paper (Higher) : Paper 3 Calculator - June 2017 - Mathematics > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.mathematics.AQA-8300-RS-NOV23_PDF/3482ee998fb51bb7ac17d1d017607608534b7686.pdf
   - `Post-16 (8300) results snapshot - November 2025 - Mathematics GCSE Mathematics • PDF • 3.94 MB • Published: 03 Feb 2026 Exam preparation Analysis` - could not work out doc type - context: Question paper ( Modified A4 18pt) (Foundation): Paper 3 Calculator - June 2024 - Mathematics > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/48fb6c26-0d91-46b7-a526-b4e403eca7b4/1bb239d87e163619e73c8c1fc279381c1216c161.pdf
-  - `Insight report: results at a glance - June 2019 - Mathematics GCSE Mathematics • PDF • 434.3 KB • Published: 17 Sep 2019 Exam preparation Analysis` - could not work out doc type - context: Build maths resources in minutes with Exampro > 10 > GCSE Mathematics8300 - https://www.aqa.org.uk/files/resources.mathematics.AQA-8300-RIS-2019_PDF/2782431d0279994275d621b95155bd8027d54acb.pdf
+  - `Insight report: results at a glance - June 2019 - Mathematics GCSE Mathematics • PDF • 434.3 KB • Published: 17 Sep 2019 Exam preparation Analysis` - could not work out doc type - context: 8300 GCSE Foundation Indices Practice Topic Test > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.mathematics.AQA-8300-RIS-2019_PDF/2782431d0279994275d621b95155bd8027d54acb.pdf
   - `Insight report: results at a glance - June 2018 - Mathematics GCSE Mathematics • PDF • 920.74 KB • Published: 19 Oct 2018 Exam preparation Analysis` - could not work out doc type - context: Notes and guidance: tips for students (poster) - Mathematics > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.mathematics.AQA-8300-RIS_PDF/7a1a3a3122cd025ffef7727036d7c269d432d7eb.pdf
   - `8300/2F Foundation Tier Shadow question paper 2020 GCSE Mathematics • PDF • 2.29 MB • Published: 01 Aug 2024 Exam preparation` - could not work out series - context: 8300/2H Higher Tier Shadow paper Mark scheme 2020 v1.3 > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.10363/7000edc7c88220685fb332752f1a42fabea83305.pdf
   - `(no text)` - could not work out doc type - context: Question paper (Foundation): Paper 1 Non-calculator - June 2025 - https://cdn.sanity.io/files/p28bar15/green/e1b7736f029e91ae154d9a08fd85dfeed7d83e84.pdf
@@ -977,8 +977,7 @@ Source: https://www.aqa.org.uk/subjects/english/a-level/english-7702/assessment-
 - Levels: {'A-level': 76}
 - Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 89}
 - Unclassified samples (of 102):
-  - `2027 candidate record form - A-level English Language NEA – Language in action (7702/C) - English A-level English Language • PDF • 133.92 KB • Published: 01 Oct 2026` - could not work out doc type - context: Build English resources in minutes with Exampro > 10 > A-level English Language7702 - https://www.aqa.org.uk/files/efa9c851-3690-44a4-a978-3b0a40c9449a/bab88556cce35e997b3eb390b1eff7db0e25083b.pdf
-  - `(no text)` - could not work out doc type and series - context: 2027 candidate record form - A-level English Language NEA – Language in action (7702/C) - https://cdn.sanity.io/files/p28bar15/green/bab88556cce35e997b3eb390b1eff7db0e25083b.pdf
+  - `2027 candidate record form - A-level English Language NEA – Language in action (7702/C) - English A-level English Language • PDF • 133.92 KB • Published: 01 Oct 2026` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 2 Language diversity and change - June 2025 - English > Build English resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/efa9c851-3690-44a4-a978-3b0a40c9449a/bab88556cce35e997b3eb390b1eff7db0e25083b.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/2b8b76b08b0379752754a7dd0a590e3c58d5aa1c.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/74cf78d77ff9e877d6f910e8894ea0ffb00425c1.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/5e81564c293a16c8559d1c2cd36c2d9df3d1f4a7.pdf
@@ -987,6 +986,7 @@ Source: https://www.aqa.org.uk/subjects/english/a-level/english-7702/assessment-
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/f88a8cf83ef4493fcb5e81a619f55df7e2852eee.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/185778d81dfa0e6500b5e067d8e50cd4a03c37f2.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/f04ed00a470019fa421ba20be31eb3fd44cbeb76.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/e439a09e6f93008b604d8c917f75ea478371b737.pdf
 
 ### aqa-a-level-english-language-and-literature-7707
 
@@ -1351,15 +1351,15 @@ Source: https://www.aqa.org.uk/subjects/spanish/a-level/spanish-7692/assessment-
 ### aqa-level-2-certificate-further-mathematics-8365
 
 Source: https://www.aqa.org.uk/subjects/mathematics/aqa-certificate/mathematics-8365/assessment-resources (browser)
-- Document types: {'question_paper': 20, 'mark_scheme': 17, 'examiner_report': 10, 'insert': 2}
+- Document types: {'mark_scheme': 17, 'question_paper': 20, 'examiner_report': 10, 'insert': 2}
 - Levels: {'Level 2 Certificate': 49}
 - Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 81}
 - Unclassified samples (of 82):
-  - `Algebraic proof mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 236.3 KB • Published: 01 Aug 2024` - could not work out series - context: L2FM Topic tests - Calculus zip file > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11561/0e2ee7f328d0dcf3bd0c9670b449c3b062afdd1e.pdf
-  - `8365 L2 Further Maths - Calculus - Finding dy dx and the equations of tangents and normals - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 268.61 KB • Published: 01 Aug 2024` - could not work out series - context: Build maths resources in minutes with Exampro > 10 > AQA Certificate Level 2 Further Mathematics8365 - https://www.aqa.org.uk/files/aam.11708/7893a2228255586a54ce6c52fae97850f57fd33f.pdf
+  - `Algebraic proof mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 236.3 KB • Published: 01 Aug 2024` - could not work out series - context: Build maths resources in minutes with Exampro > 10 > AQA Certificate Level 2 Further Mathematics8365 - https://www.aqa.org.uk/files/aam.11561/0e2ee7f328d0dcf3bd0c9670b449c3b062afdd1e.pdf
+  - `8365 L2 Further Maths - Calculus - Finding dy dx and the equations of tangents and normals - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 268.61 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Coordinate Geometry - Gradients of parallel and perpendicular lines topic tests > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11708/7893a2228255586a54ce6c52fae97850f57fd33f.pdf
   - `8365 L2 Further Maths - Calculus - Minima and Maxima Problems - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 295.14 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Calculus - Finding dy dx and the equations of tangents and normals - Mark scheme > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11854/9d9e529e924a189025b7cc424dd14ad7d73c47d5.pdf
   - `8365 L2 Further Maths - Algebra - Algebraic Fractions - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 250.73 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Geometry - Geometric proof - Mark scheme > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11631/059fc06563ad3f5baabf50a41cd4a9f31431d1b4.pdf
-  - `8365 L2 Further Maths - Coordinate Geometry - Gradients of parallel and perpendicular lines mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 334.89 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Algebra - Algebraic Fractions - Mark scheme > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11700/e290b1d2c8ac8b82919513a7e05ff5e1c05e6d94.pdf
+  - `8365 L2 Further Maths - Coordinate Geometry - Gradients of parallel and perpendicular lines mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 334.89 KB • Published: 01 Aug 2024` - could not work out series - context: Build maths resources in minutes with Exampro > 10 > AQA Certificate Level 2 Further Mathematics8365 - https://www.aqa.org.uk/files/aam.11700/e290b1d2c8ac8b82919513a7e05ff5e1c05e6d94.pdf
   - `8365 L2 Further Maths - Algebra - Composite functions - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 271.83 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Coordinate Geometry - Gradients of parallel and perpendicular lines mark scheme > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11719/9230bd74f206b556ecfaa53ae63c8c7a95111b85.pdf
   - `8365 L2 Further Maths - Algebra - Simultaneous equations Two Unknowns - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 276.41 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Algebra - Composite functions - Mark scheme > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11800/228633a3bcaed81793f1df89ced254e179664470.pdf
   - `8365 L2 Further Maths - Algebra - Simultaneous equations Three Unknowns - Mark scheme AQA Certificate Level 2 Further Mathematics • PDF • 284.04 KB • Published: 01 Aug 2024` - could not work out series - context: 8365 L2 Further Maths - Algebra - Simultaneous equations Two Unknowns - Mark scheme > Build maths resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/aam.11802/a958622485cccbd924cc88ff5e77cd7233a3189c.pdf
@@ -1928,14 +1928,14 @@ Source: https://www.aqa.org.uk/subjects/science/gcse/science-8464/assessment-res
 - Unclassified samples (of 549):
   - `Insight report: results at a glance - June 2019 - GCSE Combined Science: Trilogy 8464 GCSE Combined Science: Trilogy • PDF • 480.13 KB • Published: 17 Sep 2019` - could not work out doc type - context: Insert (Modified A4 18pt) (Foundation; Higher) : equations sheet - June 2022 - Physics > Build science resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.science.AQA-8464-RIS-2019_PDF/32b0f889f137b1b15c0a0b5b19ebd810ff367454.pdf
   - `Insight report: results at a glance - June 2018 - GCSE Combined Science: Trilogy 8464 GCSE Combined Science: Trilogy • PDF • 1.24 MB • Published: 17 Sep 2018` - could not work out doc type - context: Examiner report (Higher): Paper 1 Physics - June 2025 - Science > Build science resources in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.science.AQA-8464-RIS_PDF/8922330a4cd377ab363760ebbaf544ab49c10729.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/e525de23755e6bd3752036bed9c81942f2e7984d.pdf
+  - `(no text)` - could not work out doc type - context: Question paper (Higher): Paper 2 Chemistry - June 2025 - https://cdn.sanity.io/files/p28bar15/green/9555e568f9626fb73491b7a1d9abf678d95f70bc.pdf
+  - `(no text)` - could not work out doc type - context: Question paper (Higher): Paper 2 Biology - June 2025 - https://cdn.sanity.io/files/p28bar15/green/43e367a0282ef3fd7595ae7f6935a8f0b9a426dc.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/15e37eb2c19dd8e01efb652824d804c3ac2027e2.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/936323a2270f53f49ab862438d162b66c546bfa5.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/e7eafc896cb4b1a383af7eac591fcb7c753f3cd2.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/afe4c169d2ce96e8b9322b0a58f93fb4cd3fb076.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/0d3e0f85c203c68f4b056f828bab7010be91ec14.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/936323a2270f53f49ab862438d162b66c546bfa5.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/5a84b4dfab2bf60404621638058e3b8cfdc811ed.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/e2f07125677d4db67412f2f903d6ab49bbdf2fa2.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/2ad3c9b46513caa70e678d411ee5bc6868ff3979.pdf
 
 ### aqa-gcse-computer-science-8525
 
@@ -1983,13 +1983,13 @@ Source: https://www.aqa.org.uk/subjects/design-and-technology/gcse/design-and-te
   - `Answers and commentary: Paper 1 - Design and Technology GCSE Design and Technology • PDF • 940.63 KB • Published: 28 Aug 2025` - could not work out doc type - context: Question paper (Modified A3 36pt): Paper 1 - June 2023 - Design and Technology > Build design and technology assessments in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.design-and-technology.AQA-85521-EX_pdf/76272190d03bf4d4de31eba2d0ee0327eba7c3f9.pdf
   - `2027 candidate record form - GCSE Design and Technology NEA (8552/C) - Design and Technology GCSE Design and Technology • PDF • 153.08 KB • Published: 25 Sep 2026` - could not work out doc type and series - context: 2027 candidate record form - GCSE Design and Technology NEA (8552/C) - Design and Technology > Build design and technology assessments in minutes with Exampro > 10 - https://www.aqa.org.uk/files/43b7d740-e923-452f-81aa-87a18340f464/d936d6fe19ba7d4cb59e641154feaee0589596f7.pdf
   - `2027 centre declaration sheet PDF • 73.49 KB • Published: 06 Oct 2026` - could not work out doc type - context: 2027 candidate record form - GCSE Design and Technology NEA (8552/C) - Design and Technology > Build design and technology assessments in minutes with Exampro > 10 - https://www.aqa.org.uk/files/5ddceb6d-04fa-45fd-8193-cbf5452b6943/b13bf28632a8bf8f1505e57790277c82b8bd6b0d.pdf
-  - `(no text)` - could not work out doc type - context: Question paper: Paper 1 - June 2025 - https://cdn.sanity.io/files/p28bar15/green/fb23bd3ad5171cd6010a07354780484d166f5a41.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/d1ed04f6f78a9bd0cfeeca26f44220e1c68100bf.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/4c3ad1cf55a8f3dfbf471bd50c1d63ad5f6f3647.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/41c5edf1e8f0535d24265e5ad60fe8ca4b195449.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/18c688dd18fd2f6d3cbcb591a212239c928ed134.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/c020f3bd1badb947eaaa7e614e108797625a708a.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/9cdef6f9974d27710a53aa3b0422b9d2b1e1e5ee.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/b126243fa91069a7b7bd22e3f50a77a1039e80f7.pdf
 
 ### aqa-gcse-drama-8261
 
@@ -2068,16 +2068,16 @@ Source: https://www.aqa.org.uk/subjects/food-preparation-and-nutrition/gcse/food
 Source: https://www.aqa.org.uk/subjects/french/gcse/french-8652/assessment-resources (browser)
 - Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 47}
 - Unclassified samples (of 25):
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/7c8d4b42c166fe23dcb63897becd7682b0fbea94.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/2ff0fa42fb06272872f84fc7be38bb580f7f864d.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/fec031c241c95c0df79dbe732fcf0342a22cae4c.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/77e2132aa36f718b5d83855a457edfa01e4649b1.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/c74afbe1f3124072eaf2bfe246e619c631ee34bb.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/585d85a1046e7d42e8fa78ffbbbc615237956248.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/2c9428c3df853f95bae6bff6b27d260933efddc4.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/f25a2c6d91fb615ef4cf2a9d57547dc9aa30bd30.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/c71be1ac8f2fa56828486d910af31933f585de65.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/b751f11daf7a5c47825d968601d151b7ad80b2ad.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/36dadca33c2f23a32acd7087f3d5e8b23ff15553.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/2fe90b307ec5e1ca784745f7d2af943f7e44c1ad.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/45ad1d3c0b8cee3c99cc6b491b9011600ef2c2b8.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/4556de7721919cac9a68b7048ee9828c628a06cc.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/7c8d4b42c166fe23dcb63897becd7682b0fbea94.pdf
 
 ### aqa-gcse-german-8662
 
@@ -2266,7 +2266,6 @@ Source: https://www.aqa.org.uk/subjects/religious-studies/gcse/religious-studies
 - Unclassified samples (of 153):
   - `Insight report: results at a glance - June 2019 - Religious Studies PDF • 500.42 KB • Published: 17 Sep 2019` - could not work out doc type - context: Mark scheme: Paper 1 Section A Option 4 The study of religions (Judaism) - November 2020 - Religious Studies > Build religious studies assessments in minutes with Exampro > 10 - https://www.aqa.org.uk/files/resources.rs.AQA-8061-8062-8063-RIS-2019_PDF/526aa952ac52d38437192417ee613f6b3a87ec9a.pdf
   - `GCSE Religious Studies - Summary of changes June 2026 PDF • 130.92 KB • Published: 14 Mar 2025` - could not work out doc type - context: Mark scheme - Paper 1 Section A Option 2 The study of religions (Christianity) - Sample set 1 from 2026 - Religious Studies > Build religious studies assessments in minutes with Exampro > 10 - https://www.aqa.org.uk/files/a8b2db9a-30f7-4fdc-b5bc-c3c671d4e8bf/17b81d9febe3965116bea026d1f9448a3496368c.pdf
-  - `(no text)` - could not work out doc type - context: Question paper: Paper 1 Section A Option 3 The study of religions (Islam) - June 2025 - https://cdn.sanity.io/files/p28bar15/green/1457c37455786cea00d3652035a874ef4a934cda.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/5b0c2fa702bebb7e25fe269f000d741a331834d2.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/15533e66a6bc585983115ee80215021774eca497.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/41e7385518901dae1a6dcff1f91ae134db5d7e3e.pdf
@@ -2274,11 +2273,12 @@ Source: https://www.aqa.org.uk/subjects/religious-studies/gcse/religious-studies
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/f741e13a4bf0e79166062f5637075106a0b9051c.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/55ca740a81aa95fccd3d6253a62a78d7b6bb52c4.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/59c81bee483a3230defac8b134cb0f3c740fc6b3.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/c4c13c5e78768ed19d01cd025a7ea68d34d8a0ea.pdf
 
 ### aqa-gcse-religious-studies-8062
 
 Source: https://www.aqa.org.uk/subjects/religious-studies/gcse/religious-studies-8062/assessment-resources (browser)
-- Document types: {'question_paper': 86, 'examiner_report': 66, 'mark_scheme': 87}
+- Document types: {'question_paper': 86, 'mark_scheme': 87, 'examiner_report': 66}
 - Levels: {'GCSE': 239}
 - Skipped: {'not a paper (modified, specimen, data sheet, etc.)': 214}
 - Unclassified samples (of 291):
@@ -2287,11 +2287,11 @@ Source: https://www.aqa.org.uk/subjects/religious-studies/gcse/religious-studies
   - `GCSE Religious Studies - Summary of changes June 2026 PDF • 130.92 KB • Published: 14 Mar 2025` - could not work out doc type - context: Examiner report: Paper 1 Option 7 The study of religions (Sikhism) - June 2023 - Religious Studies > Build religious studies assessments in minutes with Exampro > 10 - https://www.aqa.org.uk/files/a8b2db9a-30f7-4fdc-b5bc-c3c671d4e8bf/17b81d9febe3965116bea026d1f9448a3496368c.pdf
   - `(no text)` - could not work out doc type - context: Question paper: Paper 1 Option 5 The study of religions (Islam) - June 2025 - https://cdn.sanity.io/files/p28bar15/green/70061c5961e282c4e47932b926dfaf2937b5bb21.pdf
   - `(no text)` - could not work out doc type - context: Question paper: Paper 1 Option 3 The study of religions (Christianity) - June 2025 - https://cdn.sanity.io/files/p28bar15/green/b0a1c85085744d9790e8f4ce954bf77c3fbaefbf.pdf
-  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/f918afcf91cdf6ba13f7ae723890f074a1ecb484.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/ca985272cb3fce64e31f311bd77771519da1addb.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/64d1b51f1bea5a12a117a222ebb8c4ab1426a228.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/4d1bd7ee364cb7ce0dd767759ba74968feacd1a8.pdf
   - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/97def0be5689ef1fcd8bce9253235db0c851f424.pdf
+  - `(no text)` - could not work out doc type and series - context: (none) - https://cdn.sanity.io/files/p28bar15/green/f918afcf91cdf6ba13f7ae723890f074a1ecb484.pdf
 
 ### aqa-gcse-religious-studies-8063
 
